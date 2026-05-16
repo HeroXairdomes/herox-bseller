@@ -3,835 +3,809 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Bseller — Supported Structures Knowledge Base</title>
-<meta name="description" content="Answers to the 97 most-asked questions about air domes, distilled from 1,500+ sales meetings. Pricing, engineering, HVAC, weather, permits, and more." />
+<title>HeroX Air Domes — Cover Anything. In 12 Weeks. For 1/3 the Cost.</title>
+<meta name="description" content="Air-supported domes engineered by HeroX. 20-year membrane. Stamped engineering. Cabled safety. $15–25/sqft turnkey — 1/3 the cost of steel. Built for sport, industry, storage." />
+<meta property="og:title" content="HeroX Air Domes — Cover Anything. For 1/3 the Cost." />
+<meta property="og:description" content="Air-supported domes engineered by HeroX. 20-year membrane, cabled safety, stamped engineering. $15–25/sqft turnkey, 12-week lead time." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Calistoga&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..800&family=Inter:wght@300..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <style>
   :root {
-    --bg: #F8FAFC;
-    --fg: #0F172A;
-    --muted: #475569;
-    --subtle: #64748B;
-    --border: #E2E8F0;
+    --bg: #F5F1E8;
+    --bg-2: #ECE6D7;
+    --bg-dark: #0A0A0A;
     --surface: #FFFFFF;
-    --surface-2: #F1F5F9;
-    --accent: #2563EB;
-    --accent-hover: #1D4ED8;
-    --accent-soft: #EFF6FF;
-    --ring: #93C5FD;
-    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
-    --shadow-md: 0 4px 16px -4px rgba(15, 23, 42, 0.08), 0 2px 6px -2px rgba(15, 23, 42, 0.04);
-    --shadow-lg: 0 24px 48px -16px rgba(15, 23, 42, 0.12);
-    --radius: 14px;
-    --radius-sm: 8px;
+    --fg: #0A0A0A;
+    --fg-soft: #1F1F1F;
+    --fg-on-dark: #F5F1E8;
+    --muted: #595959;
+    --subtle: #7A7A7A;
+    --border: rgba(10,10,10,0.10);
+    --border-strong: rgba(10,10,10,0.18);
+    --accent: #C2410C;
+    --accent-hover: #9A330A;
+    --accent-soft: #FCE7DA;
+    --blue: #1E40AF;
+    --blue-soft: #DBE3F7;
+    --green: #166534;
+    --red: #B91C1C;
+    --ring: rgba(194,65,12,0.30);
+    --shadow-sm: 0 1px 2px rgba(10,10,10,0.04);
+    --shadow-md: 0 8px 24px -8px rgba(10,10,10,0.10), 0 2px 6px -2px rgba(10,10,10,0.05);
+    --shadow-lg: 0 32px 64px -24px rgba(10,10,10,0.20);
+    --radius: 16px;
+    --radius-sm: 10px;
+    --radius-lg: 28px;
+    --max: 1280px;
   }
   * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
   body {
     margin: 0;
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     background: var(--bg);
     color: var(--fg);
-    font-size: 16px;
-    line-height: 1.6;
+    font-size: 17px;
+    line-height: 1.55;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: 'cv11','ss01';
   }
   ::selection { background: var(--accent); color: #fff; }
+  a { color: inherit; }
+  img, svg { display: block; max-width: 100%; }
+  button { font: inherit; cursor: pointer; }
 
-  /* ---------- Layout ---------- */
-  .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+  /* ---------- Layout primitives ---------- */
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+  section { padding: clamp(64px, 10vw, 144px) 0; position: relative; }
+  section.tight { padding: clamp(48px, 7vw, 96px) 0; }
+  .section-tag {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px; font-weight: 500;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--accent);
+    padding: 6px 10px;
+    border: 1px solid var(--accent);
+    border-radius: 999px;
+    margin-bottom: 24px;
+  }
+  .section-tag.blue { color: var(--blue); border-color: var(--blue); }
+  .section-tag.light { color: var(--fg-on-dark); border-color: rgba(245,241,232,0.35); }
+
+  /* ---------- Typography ---------- */
+  h1, h2, h3, h4 { font-family: 'Fraunces', Georgia, serif; font-weight: 400; letter-spacing: -0.022em; margin: 0; line-height: 1.02; font-variation-settings: 'opsz' 144, 'SOFT' 30; }
+  .display-xl { font-size: clamp(52px, 9vw, 128px); letter-spacing: -0.035em; line-height: 0.95; }
+  .display-lg { font-size: clamp(40px, 6vw, 84px); letter-spacing: -0.028em; line-height: 0.98; }
+  .display-md { font-size: clamp(32px, 4.2vw, 56px); }
+  .display-sm { font-size: clamp(24px, 2.4vw, 32px); line-height: 1.15; }
+  .eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+  .lede { font-size: clamp(18px, 1.7vw, 22px); color: var(--muted); line-height: 1.5; max-width: 64ch; }
+  .small { font-size: 14px; color: var(--muted); }
+  .mono { font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; }
+  .italic { font-style: italic; }
+  .num { font-variant-numeric: tabular-nums; }
+
+  /* ---------- Buttons ---------- */
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 14px 22px;
+    border-radius: 999px;
+    font-weight: 500; font-size: 15px;
+    text-decoration: none;
+    border: 1px solid transparent;
+    transition: transform .15s ease, background .2s ease, color .2s ease, border-color .2s ease;
+    white-space: nowrap;
+  }
+  .btn:focus-visible { outline: none; box-shadow: 0 0 0 4px var(--ring); }
+  .btn-primary { background: var(--accent); color: #fff; }
+  .btn-primary:hover { background: var(--accent-hover); }
+  .btn-dark { background: var(--fg); color: var(--bg); }
+  .btn-dark:hover { background: #1F1F1F; }
+  .btn-ghost { background: transparent; color: var(--fg); border-color: var(--border-strong); }
+  .btn-ghost:hover { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+  .btn-on-dark { background: var(--bg); color: var(--fg); }
+  .btn-on-dark:hover { background: #fff; }
+  .btn-ghost-on-dark { background: transparent; color: var(--fg-on-dark); border-color: rgba(245,241,232,0.35); }
+  .btn-ghost-on-dark:hover { background: rgba(245,241,232,0.10); border-color: var(--fg-on-dark); }
+  .btn-lg { padding: 18px 28px; font-size: 16px; }
+  .btn-sm { padding: 9px 14px; font-size: 13px; }
+  .btn .arrow { transition: transform .2s ease; }
+  .btn:hover .arrow { transform: translateX(3px); }
 
   /* ---------- Header ---------- */
   header.site {
     position: sticky; top: 0; z-index: 50;
-    background: rgba(248, 250, 252, 0.85);
-    backdrop-filter: saturate(180%) blur(12px);
-    -webkit-backdrop-filter: saturate(180%) blur(12px);
+    background: rgba(245,241,232,0.78);
+    backdrop-filter: saturate(160%) blur(14px);
+    -webkit-backdrop-filter: saturate(160%) blur(14px);
     border-bottom: 1px solid var(--border);
   }
-  .nav {
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 16px 0;
-  }
-  .brand {
-    display: flex; align-items: center; gap: 10px;
-    font-family: 'Calistoga', serif;
-    font-size: 22px; color: var(--fg);
-    text-decoration: none; letter-spacing: -0.01em;
-  }
+  .nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; gap: 24px; }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--fg); }
   .brand-mark {
-    width: 32px; height: 32px;
-    background: var(--fg); color: #fff;
-    border-radius: 8px;
+    width: 36px; height: 36px;
+    background: var(--fg); color: var(--bg);
+    border-radius: 50%;
     display: grid; place-items: center;
-    font-family: 'Inter'; font-weight: 800; font-size: 16px;
-    letter-spacing: -0.02em;
+    font-family: 'Fraunces'; font-weight: 500; font-size: 18px; letter-spacing: -0.04em;
   }
+  .brand-name {
+    font-family: 'Fraunces'; font-size: 22px; letter-spacing: -0.02em;
+  }
+  .brand-name b { font-weight: 600; }
+  .nav-links { display: none; gap: 28px; align-items: center; }
+  .nav-links a {
+    text-decoration: none; color: var(--fg-soft);
+    font-size: 14px; font-weight: 500;
+    transition: color .15s;
+  }
+  .nav-links a:hover { color: var(--accent); }
   .nav-actions { display: flex; gap: 8px; align-items: center; }
-  .btn {
-    display: inline-flex; align-items: center; gap: 8px;
-    font: inherit; font-weight: 500;
-    padding: 10px 16px;
-    border-radius: 10px;
-    border: 1px solid transparent;
-    cursor: pointer;
-    transition: background 150ms ease, color 150ms ease, border-color 150ms ease, transform 150ms ease;
-    min-height: 44px;
-    text-decoration: none;
-    white-space: nowrap;
+  @media (min-width: 980px) {
+    .nav-links { display: flex; }
   }
-  .btn:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }
-  .btn-primary {
-    background: var(--accent); color: #fff;
+
+  /* ---------- Footer ---------- */
+  footer.site {
+    background: var(--bg-dark);
+    color: var(--fg-on-dark);
+    padding: 96px 0 48px;
   }
-  .btn-primary:hover { background: var(--accent-hover); }
-  .btn-ghost { background: transparent; color: var(--fg); border-color: var(--border); }
-  .btn-ghost:hover { background: var(--surface); }
+  footer.site .grid {
+    display: grid; gap: 48px;
+    grid-template-columns: 1.6fr repeat(3, 1fr);
+  }
+  @media (max-width: 800px) {
+    footer.site .grid { grid-template-columns: 1fr 1fr; }
+  }
+  footer.site h5 { font-family: 'Inter'; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(245,241,232,0.55); margin: 0 0 18px; font-weight: 500; }
+  footer.site ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  footer.site a { color: var(--fg-on-dark); text-decoration: none; font-size: 15px; opacity: 0.85; }
+  footer.site a:hover { opacity: 1; color: var(--accent); }
+  footer.site .bottom { margin-top: 64px; padding-top: 24px; border-top: 1px solid rgba(245,241,232,0.12); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; font-size: 13px; color: rgba(245,241,232,0.55); }
 
   /* ---------- Hero ---------- */
-  .hero {
-    padding: 64px 0 40px;
-    position: relative;
+  #hero {
+    padding: clamp(56px, 8vw, 112px) 0 clamp(72px, 10vw, 144px);
+    overflow: hidden;
   }
-  .eyebrow {
-    display: inline-flex; gap: 8px; align-items: center;
-    font-size: 13px; font-weight: 500;
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 56px;
+    align-items: center;
+  }
+  @media (min-width: 1000px) {
+    .hero-grid { grid-template-columns: 1.15fr 1fr; gap: 80px; }
+  }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase;
     color: var(--muted);
-    background: var(--surface);
-    border: 1px solid var(--border);
-    padding: 6px 12px; border-radius: 999px;
-    margin-bottom: 20px;
+    margin-bottom: 28px;
   }
-  .eyebrow .dot { width: 6px; height: 6px; border-radius: 50%; background: #22C55E; }
-  h1.headline {
-    font-family: 'Calistoga', Georgia, serif;
-    font-weight: 400;
-    font-size: clamp(2.5rem, 7vw, 5.5rem);
-    line-height: 0.98;
-    letter-spacing: -0.035em;
-    color: var(--fg);
-    margin: 0 0 20px;
-    max-width: 18ch;
-  }
-  h1.headline em {
+  .hero-eyebrow .dot { width: 7px; height: 7px; background: var(--accent); border-radius: 50%; box-shadow: 0 0 0 4px var(--accent-soft); }
+  .hero h1 em {
     font-style: italic;
+    font-weight: 300;
     color: var(--accent);
+    font-variation-settings: 'opsz' 144, 'SOFT' 60;
   }
-  .lede {
-    font-size: clamp(1.05rem, 1.5vw, 1.25rem);
-    color: var(--muted);
-    max-width: 60ch;
-    margin: 0 0 36px;
-  }
-
-  /* ---------- Search ---------- */
-  .search-wrap {
-    position: relative;
-    max-width: 720px;
-    margin-bottom: 24px;
-  }
-  .search-input {
-    width: 100%;
-    font: inherit; font-size: 17px;
-    padding: 18px 56px 18px 52px;
-    border-radius: 14px;
-    border: 1.5px solid var(--border);
-    background: var(--surface);
-    color: var(--fg);
-    box-shadow: var(--shadow-sm);
-    transition: border-color 150ms ease, box-shadow 150ms ease;
-    min-height: 44px;
-  }
-  .search-input::placeholder { color: var(--subtle); }
-  .search-input:focus {
-    outline: none;
-    border-color: var(--accent);
-    box-shadow: 0 0 0 4px var(--accent-soft);
-  }
-  .search-icon {
-    position: absolute; left: 18px; top: 50%;
-    transform: translateY(-50%); pointer-events: none;
-    color: var(--subtle);
-  }
-  .clear-btn {
-    position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
-    background: var(--surface-2); border: none;
-    width: 30px; height: 30px; border-radius: 50%;
-    display: none; align-items: center; justify-content: center;
-    cursor: pointer; color: var(--muted);
-  }
-  .clear-btn:hover { background: var(--border); color: var(--fg); }
-  .clear-btn.visible { display: flex; }
-
-  /* ---------- Stats ---------- */
-  .stats {
-    display: flex; flex-wrap: wrap; gap: 28px;
-    padding-top: 20px;
+  .hero p.lede { margin: 32px 0 40px; }
+  .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+  .hero-microstats {
+    margin-top: 56px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    padding-top: 32px;
     border-top: 1px solid var(--border);
-    margin-top: 8px;
   }
-  .stat .num {
-    font-family: 'Calistoga', serif;
-    font-size: 28px;
-    letter-spacing: -0.02em;
-    color: var(--fg);
-    line-height: 1;
-    display: block;
+  .hero-microstats .stat .v {
+    font-family: 'Fraunces'; font-size: clamp(28px, 3vw, 38px); letter-spacing: -0.02em;
   }
-  .stat .lbl {
-    font-size: 13px; color: var(--subtle);
-    margin-top: 6px;
+  .hero-microstats .stat .l {
+    font-size: 13px; color: var(--muted); margin-top: 4px;
   }
+  .hero-visual {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    max-width: 560px;
+    margin: 0 auto;
+  }
+  .hero-visual svg { width: 100%; height: 100%; }
 
-  /* ---------- Categories ---------- */
-  .categories {
-    padding: 32px 0 16px;
-    display: flex; flex-wrap: wrap; gap: 8px;
-    position: sticky; top: 65px; z-index: 40;
-    background: rgba(248, 250, 252, 0.92);
-    backdrop-filter: saturate(180%) blur(8px);
-    -webkit-backdrop-filter: saturate(180%) blur(8px);
-    border-bottom: 1px solid var(--border);
-    margin-bottom: 32px;
+  /* ---------- Stats / proof strip ---------- */
+  #proof {
+    background: var(--bg-dark);
+    color: var(--fg-on-dark);
+    padding: 80px 0;
   }
-  .chip {
-    font: inherit; font-size: 14px; font-weight: 500;
-    padding: 8px 14px;
-    border-radius: 999px;
-    border: 1px solid var(--border);
-    background: var(--surface);
-    color: var(--muted);
-    cursor: pointer;
-    transition: all 150ms ease;
-    min-height: 36px;
-    display: inline-flex; align-items: center; gap: 6px;
-  }
-  .chip:hover { border-color: #CBD5E1; color: var(--fg); }
-  .chip[aria-pressed="true"] {
-    background: var(--fg); color: #fff; border-color: var(--fg);
-  }
-  .chip .count {
-    font-size: 12px; opacity: 0.7;
-    background: rgba(255,255,255,0.15);
-    padding: 1px 6px; border-radius: 999px;
-  }
-  .chip[aria-pressed="false"] .count {
-    background: var(--surface-2);
-    color: var(--subtle);
-  }
-
-  /* ---------- Results ---------- */
-  .results-meta {
-    display: flex; justify-content: space-between; align-items: baseline;
-    flex-wrap: wrap; gap: 12px;
-    margin-bottom: 20px;
-    color: var(--subtle); font-size: 14px;
-  }
-  /* ---------- Dataset toggle ---------- */
-  .mode-switch {
-    display: inline-flex;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    padding: 4px;
-    margin-bottom: 24px;
-    gap: 2px;
-    box-shadow: var(--shadow-sm);
-  }
-  .mode-btn {
-    font: inherit; font-size: 14px; font-weight: 500;
-    padding: 8px 16px;
-    border-radius: 999px;
-    border: none;
-    background: transparent;
-    color: var(--muted);
-    cursor: pointer;
-    transition: all 150ms ease;
-    min-height: 36px;
-    display: inline-flex; align-items: center; gap: 8px;
-  }
-  .mode-btn:hover { color: var(--fg); }
-  .mode-btn[aria-pressed="true"] {
-    background: var(--fg); color: #fff;
-  }
-  .mode-btn .badge {
-    font-size: 11px; font-weight: 600;
-    background: rgba(255,255,255,0.18);
-    padding: 2px 8px; border-radius: 999px;
-    color: inherit;
-  }
-  .mode-btn[aria-pressed="false"] .badge {
-    background: var(--surface-2); color: var(--subtle);
-  }
-  .load-more-wrap {
-    display: flex; justify-content: center; margin-top: 24px;
-  }
-  .load-more {
-    font: inherit; font-size: 14px; font-weight: 500;
-    padding: 12px 20px;
-    border-radius: 10px;
-    border: 1px solid var(--border);
-    background: var(--surface);
-    color: var(--fg);
-    cursor: pointer;
-    min-height: 44px;
-    transition: all 150ms ease;
-  }
-  .load-more:hover { background: var(--surface-2); border-color: #CBD5E1; }
-  .loading-msg {
-    text-align: center;
-    padding: 40px 20px;
-    color: var(--subtle);
-    font-size: 14px;
-  }
-  .grid {
-    display: grid; gap: 14px;
+  .proof-grid {
+    display: grid;
+    gap: 40px;
     grid-template-columns: 1fr;
   }
-  .card {
+  @media (min-width: 720px) { .proof-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1000px) { .proof-grid { grid-template-columns: repeat(4, 1fr); } }
+  .proof .stat { padding: 0 8px; }
+  .proof .stat .v { font-family: 'Fraunces'; font-size: clamp(40px, 4.5vw, 56px); letter-spacing: -0.025em; line-height: 1; }
+  .proof .stat .l { font-size: 14px; color: rgba(245,241,232,0.65); margin-top: 12px; }
+  .proof .stat .l b { color: var(--fg-on-dark); font-weight: 500; }
+
+  /* ---------- Value pillars ---------- */
+  .pillar-grid {
+    display: grid; gap: 24px;
+    grid-template-columns: 1fr;
+    margin-top: 56px;
+  }
+  @media (min-width: 800px) { .pillar-grid { grid-template-columns: repeat(3, 1fr); } }
+  .pillar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 36px 32px;
+    transition: border-color .2s ease, transform .25s ease;
+  }
+  .pillar:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .pillar .num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px; letter-spacing: 0.16em; color: var(--accent);
+  }
+  .pillar h3 { font-family: 'Fraunces'; font-size: 30px; margin: 16px 0 12px; letter-spacing: -0.02em; }
+  .pillar p { color: var(--muted); margin: 0; font-size: 15.5px; line-height: 1.55; }
+  .pillar .metric {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px dashed var(--border);
+    font-family: 'JetBrains Mono', monospace; font-size: 13px;
+    color: var(--fg);
+  }
+
+  /* ---------- Use cases ---------- */
+  .use-grid {
+    display: grid; gap: 16px;
+    grid-template-columns: repeat(1, 1fr);
+    margin-top: 56px;
+  }
+  @media (min-width: 700px) { .use-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1000px) { .use-grid { grid-template-columns: repeat(3, 1fr); } }
+  .use-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    position: relative;
+    overflow: hidden;
+    transition: transform .25s ease, border-color .2s ease;
+  }
+  .use-card:hover { transform: translateY(-3px); border-color: var(--fg); }
+  .use-card .icon { width: 40px; height: 40px; color: var(--accent); margin-bottom: 16px; }
+  .use-card h4 { font-family: 'Fraunces'; font-size: 24px; margin: 0 0 8px; }
+  .use-card p { font-size: 14.5px; color: var(--muted); margin: 0; }
+  .use-card .tags {
+    margin-top: 20px;
+    display: flex; flex-wrap: wrap; gap: 6px;
+  }
+  .use-card .tag {
+    font-family: 'JetBrains Mono', monospace; font-size: 11px;
+    color: var(--fg-soft);
+    background: var(--bg-2);
+    padding: 4px 10px; border-radius: 999px;
+  }
+  .use-card .range {
+    margin-top: 20px;
+    font-family: 'JetBrains Mono', monospace; font-size: 12px;
+    color: var(--muted);
+    border-top: 1px dashed var(--border);
+    padding-top: 14px;
+  }
+  .use-card .range b { color: var(--fg); font-weight: 500; }
+
+  /* ---------- ROI Calculator ---------- */
+  #calc { background: var(--bg-2); }
+  .calc-grid {
+    display: grid; gap: 48px;
+    grid-template-columns: 1fr;
+    margin-top: 56px;
+  }
+  @media (min-width: 980px) { .calc-grid { grid-template-columns: 1fr 1.2fr; } }
+  .calc-inputs {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 36px;
+  }
+  .calc-row { margin-bottom: 24px; }
+  .calc-row label { display: flex; justify-content: space-between; align-items: baseline; font-size: 14px; font-weight: 500; margin-bottom: 10px; }
+  .calc-row label .val { font-family: 'JetBrains Mono', monospace; color: var(--accent); }
+  .calc-row input[type="range"] {
+    width: 100%;
+    -webkit-appearance: none; appearance: none;
+    height: 4px; background: var(--border-strong); border-radius: 4px; outline: none;
+  }
+  .calc-row input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none; appearance: none;
+    width: 22px; height: 22px;
+    background: var(--accent); border-radius: 50%;
+    cursor: pointer; box-shadow: 0 2px 8px rgba(194,65,12,0.35);
+    transition: transform .15s;
+  }
+  .calc-row input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
+  .calc-row input[type="range"]::-moz-range-thumb {
+    width: 22px; height: 22px; background: var(--accent);
+    border-radius: 50%; border: none; cursor: pointer;
+  }
+  .calc-options { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .calc-option {
+    padding: 8px 14px; border-radius: 999px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    font-size: 13px; cursor: pointer;
+    transition: all .2s ease;
+  }
+  .calc-option[aria-pressed="true"] {
+    background: var(--fg); color: var(--bg); border-color: var(--fg);
+  }
+  .calc-output {
+    display: flex; flex-direction: column; gap: 18px;
+  }
+  .calc-out-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+  }
+  .calc-out-card.hero-out { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+  .calc-out-card .lbl { font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.65; }
+  .calc-out-card .v { font-family: 'Fraunces'; font-size: clamp(36px, 4.2vw, 56px); letter-spacing: -0.02em; line-height: 1.05; margin: 8px 0 4px; }
+  .calc-out-card .sub { font-size: 14px; opacity: 0.8; }
+  .calc-vs {
+    display: grid; gap: 16px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .calc-vs-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
+  .calc-vs-card .lbl { font-size: 12px; color: var(--muted); }
+  .calc-vs-card .v { font-family: 'Fraunces'; font-size: 28px; margin-top: 6px; }
+  .calc-vs-card .delta { font-size: 13px; color: var(--green); font-weight: 500; margin-top: 4px; font-family: 'JetBrains Mono', monospace; }
+  .calc-vs-card.red .delta { color: var(--red); }
+
+  /* ---------- Anatomy ---------- */
+  #anatomy { background: var(--bg-dark); color: var(--fg-on-dark); }
+  #anatomy h2 { color: var(--fg-on-dark); }
+  #anatomy .lede { color: rgba(245,241,232,0.72); }
+  .anatomy-grid {
+    margin-top: 64px;
+    display: grid; gap: 48px;
+    grid-template-columns: 1fr;
+    align-items: center;
+  }
+  @media (min-width: 980px) { .anatomy-grid { grid-template-columns: 1.1fr 1fr; } }
+  .anatomy-visual {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    background: linear-gradient(180deg, rgba(245,241,232,0.04), rgba(245,241,232,0));
+    border: 1px solid rgba(245,241,232,0.10);
+    border-radius: var(--radius-lg);
+    padding: 32px;
+  }
+  .anatomy-visual svg { width: 100%; height: 100%; }
+  .anatomy-parts { display: grid; gap: 8px; }
+  .anatomy-part {
+    background: rgba(245,241,232,0.04);
+    border: 1px solid rgba(245,241,232,0.10);
+    border-radius: var(--radius-sm);
+    padding: 18px 20px;
+    cursor: pointer;
+    transition: all .2s ease;
+  }
+  .anatomy-part:hover, .anatomy-part[aria-pressed="true"] {
+    background: rgba(194,65,12,0.10);
+    border-color: var(--accent);
+  }
+  .anatomy-part h4 {
+    font-family: 'Inter'; font-size: 16px; font-weight: 600;
+    display: flex; justify-content: space-between; align-items: baseline;
+    color: var(--fg-on-dark);
+    margin: 0 0 6px;
+    letter-spacing: 0;
+  }
+  .anatomy-part h4 .n { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--accent); }
+  .anatomy-part p { margin: 0; font-size: 13.5px; color: rgba(245,241,232,0.70); line-height: 1.5; }
+
+  /* ---------- Compare table ---------- */
+  .compare {
+    margin-top: 48px;
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius);
     overflow: hidden;
-    transition: border-color 200ms ease, box-shadow 200ms ease, transform 200ms ease;
   }
-  .card:hover { border-color: #CBD5E1; box-shadow: var(--shadow-md); }
-  .card[open] { box-shadow: var(--shadow-md); border-color: #CBD5E1; }
-  .card summary {
-    list-style: none;
-    padding: 20px 24px;
-    cursor: pointer;
-    display: flex; align-items: center; justify-content: space-between;
-    gap: 16px;
-    min-height: 44px;
+  .compare table { width: 100%; border-collapse: collapse; min-width: 760px; }
+  .compare-wrap { overflow-x: auto; }
+  .compare th, .compare td { padding: 16px 20px; text-align: left; font-size: 14px; vertical-align: top; }
+  .compare th { font-weight: 500; color: var(--muted); background: var(--bg-2); border-bottom: 1px solid var(--border); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; }
+  .compare th.us { color: var(--accent); }
+  .compare td { border-bottom: 1px solid var(--border); }
+  .compare tr:last-child td { border-bottom: none; }
+  .compare td.us { background: var(--accent-soft); color: var(--fg); font-weight: 500; }
+  .compare td:first-child { font-weight: 500; }
+  .compare .yes { color: var(--green); font-weight: 600; }
+  .compare .no { color: var(--red); }
+  .compare .meh { color: var(--muted); }
+
+  /* ---------- Timeline ---------- */
+  .timeline {
+    margin-top: 56px;
+    display: grid;
+    gap: 0;
+    counter-reset: tl;
   }
-  .card summary::-webkit-details-marker { display: none; }
-  .card summary:focus-visible {
-    outline: 3px solid var(--ring);
-    outline-offset: -3px;
-  }
-  .q {
-    font-size: clamp(1rem, 1.3vw, 1.075rem);
-    font-weight: 600;
-    color: var(--fg);
-    line-height: 1.4;
-    flex: 1;
-  }
-  .q-meta {
-    display: flex; gap: 8px; align-items: center; flex-shrink: 0;
-  }
-  .cat-tag {
-    font-size: 11px; font-weight: 500;
-    text-transform: uppercase; letter-spacing: 0.04em;
-    color: var(--muted);
-    background: var(--surface-2);
-    padding: 4px 8px; border-radius: 6px;
-    white-space: nowrap;
-  }
-  .chevron {
-    color: var(--subtle);
-    transition: transform 200ms ease;
-    flex-shrink: 0;
-  }
-  .card[open] .chevron { transform: rotate(180deg); }
-  .answer {
-    padding: 0 24px 24px;
-    color: var(--fg);
+  .tl-item {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 32px;
+    padding: 24px 0;
     border-top: 1px solid var(--border);
-    margin-top: -1px;
-    animation: fadein 200ms ease;
+    counter-increment: tl;
   }
-  @keyframes fadein {
-    from { opacity: 0; transform: translateY(-4px); }
-    to { opacity: 1; transform: translateY(0); }
+  .tl-item:first-child { border-top: none; padding-top: 0; }
+  .tl-item .week {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px; color: var(--accent);
+    padding-top: 6px;
   }
-  .answer-section {
-    padding-top: 20px;
+  .tl-item h4 {
+    font-family: 'Fraunces'; font-size: 24px;
+    margin: 0 0 8px;
   }
-  .answer-label {
-    font-size: 11px; font-weight: 600;
-    text-transform: uppercase; letter-spacing: 0.08em;
-    color: var(--subtle);
-    margin-bottom: 10px;
-    display: flex; align-items: center; gap: 8px;
+  .tl-item p { margin: 0; color: var(--muted); font-size: 15px; }
+  @media (max-width: 600px) {
+    .tl-item { grid-template-columns: 1fr; gap: 8px; }
   }
-  .answer-label .pulse {
-    width: 6px; height: 6px; border-radius: 50%;
-    background: var(--accent);
+
+  /* ---------- Pricing breakdown ---------- */
+  .pricing-grid {
+    display: grid; gap: 24px;
+    grid-template-columns: 1fr;
+    margin-top: 56px;
   }
-  .answer-text {
-    font-size: 15.5px;
-    line-height: 1.7;
+  @media (min-width: 880px) { .pricing-grid { grid-template-columns: 1fr 1fr; } }
+  .price-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 36px;
+  }
+  .price-card.dark { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+  .price-card h3 { font-family: 'Fraunces'; font-size: 28px; margin: 0 0 8px; }
+  .price-card .sub { font-size: 14px; color: var(--muted); margin-bottom: 24px; }
+  .price-card.dark .sub { color: rgba(245,241,232,0.65); }
+  .price-card ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  .price-card li { display: flex; gap: 14px; font-size: 15px; align-items: flex-start; line-height: 1.45; }
+  .price-card li svg { width: 18px; height: 18px; flex-shrink: 0; margin-top: 3px; color: var(--accent); }
+  .price-card.dark li svg { color: var(--accent); }
+  .price-card li .x { color: var(--muted); }
+  .price-card .total {
+    margin-top: 32px; padding-top: 24px;
+    border-top: 1px solid var(--border);
+    font-family: 'Fraunces'; font-size: 32px;
+    letter-spacing: -0.02em;
+  }
+  .price-card.dark .total { border-top-color: rgba(245,241,232,0.18); }
+
+  /* ---------- FAQ ---------- */
+  #faq { background: var(--bg-2); }
+  .faq-toolbar {
+    margin-top: 40px;
+    display: flex; flex-wrap: wrap; gap: 16px; align-items: center;
+    justify-content: space-between;
+  }
+  .faq-search {
+    flex: 1; min-width: 280px;
+    display: flex; align-items: center; gap: 10px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 12px 20px;
+  }
+  .faq-search:focus-within { border-color: var(--accent); box-shadow: 0 0 0 4px var(--ring); }
+  .faq-search svg { width: 18px; height: 18px; color: var(--muted); }
+  .faq-search input {
+    border: none; outline: none; background: none;
+    width: 100%; font: inherit; font-size: 15px;
+  }
+  .faq-mode {
+    display: flex; gap: 0;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 4px;
+  }
+  .faq-mode button {
+    border: none; background: transparent;
+    padding: 8px 16px; border-radius: 999px;
+    font-size: 13px; font-weight: 500;
     color: var(--muted);
+    transition: all .2s;
   }
-  .better-toggle {
-    margin-top: 16px;
-    background: var(--accent-soft);
-    border: 1px solid #DBEAFE;
-    border-radius: 10px;
-    padding: 14px 16px;
-    color: var(--accent);
-    font: inherit; font-size: 14px; font-weight: 500;
+  .faq-mode button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+  .faq-chips {
+    margin-top: 24px;
+    display: flex; flex-wrap: wrap; gap: 8px;
+  }
+  .faq-chip {
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    padding: 8px 14px; border-radius: 999px;
+    font-size: 13px; font-weight: 500;
+    color: var(--fg-soft);
     cursor: pointer;
-    width: 100%;
-    text-align: left;
-    display: flex; align-items: center; justify-content: space-between; gap: 10px;
-    transition: background 150ms ease;
-    min-height: 44px;
+    transition: all .2s;
   }
-  .better-toggle:hover { background: #DBEAFE; }
-  .better-toggle[aria-expanded="true"] { background: #DBEAFE; }
-  .better-content {
+  .faq-chip[aria-pressed="true"] {
+    background: var(--accent); color: #fff; border-color: var(--accent);
+  }
+  .faq-chip .count { color: var(--muted); margin-left: 6px; font-family: 'JetBrains Mono'; font-size: 12px; }
+  .faq-chip[aria-pressed="true"] .count { color: rgba(255,255,255,0.7); }
+  .faq-list {
+    margin-top: 32px;
+    display: grid; gap: 12px;
+  }
+  .qa {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    transition: border-color .15s;
+  }
+  .qa[open] { border-color: var(--border-strong); }
+  .qa summary {
+    padding: 18px 24px;
+    cursor: pointer; list-style: none;
+    display: flex; gap: 16px; align-items: flex-start;
+    font-size: 16px; font-weight: 500;
+    user-select: none;
+  }
+  .qa summary::-webkit-details-marker { display: none; }
+  .qa summary:hover { background: var(--bg-2); }
+  .qa summary .plus { color: var(--accent); flex-shrink: 0; font-family: 'JetBrains Mono'; font-size: 18px; line-height: 1.4; transition: transform .2s; }
+  .qa[open] summary .plus { transform: rotate(45deg); }
+  .qa-body {
+    padding: 0 24px 24px 56px;
+    color: var(--fg-soft);
+    font-size: 15.5px; line-height: 1.6;
+  }
+  .qa-body mark { background: rgba(194,65,12,0.18); color: inherit; padding: 0 2px; border-radius: 3px; }
+  .qa-meta {
+    margin-top: 16px; padding-top: 12px;
+    border-top: 1px dashed var(--border);
+    display: flex; gap: 12px; align-items: center;
+    font-size: 12px; color: var(--muted);
+  }
+  .qa-cat { font-family: 'JetBrains Mono', monospace; padding: 3px 8px; background: var(--bg-2); border-radius: 999px; }
+  .qa-better {
     margin-top: 12px;
-    padding: 16px;
-    border-left: 3px solid var(--accent);
+    padding: 14px 16px;
     background: var(--accent-soft);
-    border-radius: 0 10px 10px 0;
-    font-size: 15px; line-height: 1.7;
+    border-radius: var(--radius-sm);
+    font-size: 14.5px;
     color: var(--fg);
     display: none;
   }
-  .better-content.open { display: block; animation: fadein 200ms ease; }
+  .qa-better-toggle {
+    margin-top: 12px;
+    background: transparent; border: none; padding: 0;
+    color: var(--accent); font-size: 13px; font-weight: 500;
+    cursor: pointer;
+  }
+  .qa.show-better .qa-better { display: block; }
+  .faq-empty { text-align: center; padding: 48px; color: var(--muted); font-size: 15px; }
+  .faq-loadmore { text-align: center; margin-top: 24px; }
 
-  /* ---------- Empty / Trending ---------- */
-  .empty {
-    text-align: center;
-    padding: 60px 20px;
-    color: var(--subtle);
-  }
-  .empty-title {
-    font-family: 'Calistoga', serif;
-    font-size: 28px;
-    color: var(--fg);
-    margin: 8px 0;
-  }
-  .quick-row {
-    display: flex; gap: 8px; flex-wrap: wrap;
-    margin-top: 20px; justify-content: center;
-  }
-
-  /* ---------- CTA ---------- */
-  .cta {
-    margin: 80px 0 60px;
-    padding: 56px 40px;
+  /* ---------- Final CTA ---------- */
+  #cta {
     background: var(--fg);
-    color: #fff;
-    border-radius: 24px;
-    position: relative;
-    overflow: hidden;
+    color: var(--bg);
   }
-  .cta h2 {
-    font-family: 'Calistoga', serif;
-    font-weight: 400;
-    font-size: clamp(1.75rem, 4vw, 2.75rem);
-    line-height: 1.05;
-    letter-spacing: -0.02em;
-    margin: 0 0 14px;
-    max-width: 18ch;
+  #cta h2 { color: var(--fg-on-dark); }
+  .cta-wrap { text-align: center; max-width: 720px; margin: 0 auto; }
+  .cta-wrap .lede { color: rgba(245,241,232,0.75); margin: 32px auto 40px; }
+  .cta-bullets {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 32px;
+    margin-top: 48px; font-size: 14px;
+    color: rgba(245,241,232,0.70);
   }
-  .cta p {
-    color: #94A3B8;
-    font-size: 17px;
-    max-width: 52ch;
-    margin: 0 0 28px;
-  }
-  .cta-actions { display: flex; gap: 10px; flex-wrap: wrap; }
-  .btn-on-dark { background: #fff; color: var(--fg); }
-  .btn-on-dark:hover { background: #F1F5F9; }
-  .btn-on-dark-ghost { background: transparent; color: #fff; border-color: #334155; }
-  .btn-on-dark-ghost:hover { background: #1E293B; }
+  .cta-bullets span { display: inline-flex; align-items: center; gap: 8px; }
+  .cta-bullets svg { width: 16px; height: 16px; color: var(--accent); }
 
-  /* ---------- Footer ---------- */
-  footer.site {
-    border-top: 1px solid var(--border);
-    padding: 32px 0;
-    color: var(--subtle); font-size: 13px;
-  }
-  .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; align-items: center; }
+  /* ---------- Helpers ---------- */
+  .hide-sm { display: none; }
+  @media (min-width: 720px) { .hide-sm { display: inline-flex; } }
+  .reveal { opacity: 0; transform: translateY(20px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in { opacity: 1; transform: translateY(0); }
 
-  /* ---------- Search highlight ---------- */
-  mark {
-    background: #FEF08A; color: var(--fg);
-    padding: 0 2px; border-radius: 3px;
+  /* ---------- Engineering callouts ---------- */
+  .eng-grid {
+    margin-top: 48px;
+    display: grid; gap: 16px;
+    grid-template-columns: 1fr;
   }
-
-  /* ---------- Responsive ---------- */
-  @media (min-width: 800px) {
-    .grid { grid-template-columns: 1fr 1fr; }
-    .grid .card.featured { grid-column: 1 / -1; }
+  @media (min-width: 720px) { .eng-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1080px) { .eng-grid { grid-template-columns: repeat(3, 1fr); } }
+  .eng-card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 28px;
   }
-  @media (max-width: 600px) {
-    .hero { padding: 40px 0 24px; }
-    .stats { gap: 18px; }
-    .stat .num { font-size: 22px; }
-    .cta { padding: 36px 24px; margin: 56px 0 40px; }
-    .card summary { padding: 16px 18px; gap: 10px; }
-    .answer { padding: 0 18px 18px; }
-    .cat-tag { display: none; }
-    .categories { gap: 6px; padding: 20px 0 12px; }
-    .chip { font-size: 13px; padding: 7px 11px; }
+  .eng-card .icon { width: 32px; height: 32px; color: var(--blue); margin-bottom: 16px; }
+  .eng-card h4 { font-family: 'Fraunces'; font-size: 22px; margin: 0 0 10px; }
+  .eng-card p { margin: 0; font-size: 14.5px; color: var(--muted); line-height: 1.55; }
+  .eng-card .spec {
+    margin-top: 18px; padding-top: 14px;
+    border-top: 1px dashed var(--border);
+    font-family: 'JetBrains Mono', monospace; font-size: 12.5px;
+    color: var(--fg);
   }
-  @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
-      animation-duration: 0.001ms !important;
-      transition-duration: 0.001ms !important;
-    }
-  }
+  .eng-card .spec b { color: var(--accent); font-weight: 500; }
 </style>
 </head>
 <body>
 
 <header class="site">
-  <div class="container nav">
+  <div class="wrap nav">
     <a href="#" class="brand">
-      <span class="brand-mark">B</span>
-      <span>Bseller</span>
+      <span class="brand-mark">H</span>
+      <span class="brand-name"><b>HeroX</b> Air Domes</span>
     </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#why">Why HeroX</a>
+      <a href="#uses">Use Cases</a>
+      <a href="#calc">Pricing</a>
+      <a href="#engineering">Engineering</a>
+      <a href="#timeline">Process</a>
+      <a href="#faq">FAQ</a>
+    </nav>
     <div class="nav-actions">
-      <a href="https://calendly.com/d/cth3-zmp-psc/herox-product-overview-roi-estimate-1-1-zoom-call" target="_blank" rel="noopener" class="btn btn-ghost">Book a meeting</a>
+      <a class="btn btn-ghost btn-sm hide-sm" href="#calc">See pricing</a>
+      <a class="btn btn-primary btn-sm" href="https://calendly.com/d/cth3-zmp-psc/herox-product-overview-roi-estimate-1-1-zoom-call" target="_blank" rel="noopener">Book a call <span class="arrow">→</span></a>
     </div>
   </div>
 </header>
 
 <main>
-  <section class="hero">
-    <div class="container">
-      <div class="eyebrow">
-        <span class="dot"></span>
-        Updated May 2026 · from 1,500+ sales meetings
-      </div>
-      <h1 class="headline">Everything you need to know about <em>air domes.</em></h1>
-      <p class="lede">
-        The 97 most-asked questions from our sales calls — answered in plain language.
-        Search, scan, or browse by topic. If you don't find your answer, we'll get on a call.
-      </p>
-
-      <div class="search-wrap">
-        <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="11" cy="11" r="7"></circle>
-          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-        </svg>
-        <input
-          id="search"
-          class="search-input"
-          type="search"
-          placeholder="Try: cost per square foot, snow loads, lead time, financing…"
-          aria-label="Search questions"
-          autocomplete="off"
-        />
-        <button class="clear-btn" id="clear" aria-label="Clear search">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-        </button>
-      </div>
-
-      <div class="stats">
-        <div class="stat"><span class="num">97</span><div class="lbl">Top questions</div></div>
-        <div class="stat"><span class="num">1,524</span><div class="lbl">Sales meetings analyzed</div></div>
-        <div class="stat"><span class="num">12</span><div class="lbl">Topic categories</div></div>
-        <div class="stat"><span class="num">May '26</span><div class="lbl">Last refreshed</div></div>
+  <!-- HERO -->
+  <section id="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero">
+          <div class="hero-eyebrow"><span class="dot"></span> Distilled from 1,500+ sales meetings</div>
+          <h1 class="display-xl">Cover anything.<br/>In 12 weeks.<br/><em>For 1/3 the cost.</em></h1>
+          <p class="lede">Air-supported domes engineered by HeroX. 20-year membrane. Stamped engineering. A cabled safety net no other US manufacturer offers. Built for sport, industry, and storage — anywhere in North America.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary btn-lg" href="https://calendly.com/d/cth3-zmp-psc/herox-product-overview-roi-estimate-1-1-zoom-call" target="_blank" rel="noopener">Book a 30-min ROI call <span class="arrow">→</span></a>
+            <a class="btn btn-ghost btn-lg" href="#calc">Get instant pricing</a>
+          </div>
+          <div class="hero-microstats">
+            <div class="stat"><div class="v">$15–25<span class="mono" style="font-size:.6em;color:var(--muted)">/sqft</span></div><div class="l">Turnkey, fully installed</div></div>
+            <div class="stat"><div class="v">20–30<span class="mono" style="font-size:.6em;color:var(--muted)"> yr</span></div><div class="l">Proven service life</div></div>
+            <div class="stat"><div class="v">12<span class="mono" style="font-size:.6em;color:var(--muted)"> wks</span></div><div class="l">Lead time, typical</div></div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <svg viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="domeFill" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#FCE7DA" stop-opacity="0.9"/>
+                <stop offset="100%" stop-color="#F5F1E8" stop-opacity="0.3"/>
+              </linearGradient>
+              <pattern id="ground" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+                <line x1="0" y1="20" x2="20" y2="0" stroke="#0A0A0A" stroke-opacity="0.06" stroke-width="1"/>
+              </pattern>
+            </defs>
+            <!-- ground -->
+            <rect x="0" y="430" width="600" height="170" fill="url(#ground)"/>
+            <line x1="0" y1="430" x2="600" y2="430" stroke="#0A0A0A" stroke-width="1.5"/>
+            <!-- dome -->
+            <path d="M 60 430 Q 60 110 300 110 Q 540 110 540 430 Z" fill="url(#domeFill)" stroke="#0A0A0A" stroke-width="2"/>
+            <!-- cable lines (the HeroX advantage) -->
+            <g stroke="#C2410C" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.85">
+              <path d="M 60 430 Q 80 230 300 110" fill="none"/>
+              <path d="M 100 430 Q 130 220 300 110" fill="none"/>
+              <path d="M 160 430 Q 190 200 300 110" fill="none"/>
+              <path d="M 230 430 Q 250 180 300 110" fill="none"/>
+              <path d="M 300 430 L 300 110" fill="none"/>
+              <path d="M 370 430 Q 350 180 300 110" fill="none"/>
+              <path d="M 440 430 Q 410 200 300 110" fill="none"/>
+              <path d="M 500 430 Q 470 220 300 110" fill="none"/>
+              <path d="M 540 430 Q 520 230 300 110" fill="none"/>
+            </g>
+            <!-- ribs -->
+            <g stroke="#0A0A0A" stroke-width="1" opacity="0.18">
+              <path d="M 60 430 Q 60 250 300 250" fill="none"/>
+              <path d="M 540 430 Q 540 250 300 250" fill="none"/>
+              <path d="M 60 430 Q 60 180 300 180" fill="none"/>
+              <path d="M 540 430 Q 540 180 300 180" fill="none"/>
+            </g>
+            <!-- airlock -->
+            <rect x="270" y="380" width="60" height="50" fill="#0A0A0A"/>
+            <rect x="280" y="395" width="40" height="35" fill="#C2410C"/>
+            <!-- people for scale -->
+            <g fill="#0A0A0A">
+              <circle cx="200" cy="412" r="3"/>
+              <rect x="198" y="415" width="4" height="14"/>
+              <circle cx="380" cy="412" r="3"/>
+              <rect x="378" y="415" width="4" height="14"/>
+              <circle cx="430" cy="412" r="3"/>
+              <rect x="428" y="415" width="4" height="14"/>
+            </g>
+            <!-- annotations -->
+            <g font-family="JetBrains Mono, monospace" font-size="10" fill="#0A0A0A">
+              <text x="555" y="220" text-anchor="end">apex 30–35% of width</text>
+              <line x1="300" y1="110" x2="555" y2="225" stroke="#0A0A0A" stroke-width="0.5"/>
+              <text x="20" y="330" text-anchor="start">cable net</text>
+              <line x1="80" y1="290" x2="60" y2="335" stroke="#C2410C" stroke-width="0.5"/>
+              <text x="345" y="425" font-size="9" fill="#C2410C">airlock</text>
+            </g>
+          </svg>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="container">
-    <div role="group" aria-label="Dataset" class="mode-switch">
-      <button class="mode-btn" id="modeTop" aria-pressed="true" data-mode="top">
-        Top questions <span class="badge">97</span>
-      </button>
-      <button class="mode-btn" id="modeAll" aria-pressed="false" data-mode="all">
-        All questions <span class="badge">2,536</span>
-      </button>
-    </div>
+  <!-- (sections injected below by edits) -->
 
-    <div id="categories" class="categories" role="tablist" aria-label="Topic categories"></div>
-
-    <div class="results-meta">
-      <div id="resultsCount">Showing all 97 questions</div>
-      <div id="hint" style="font-size: 12px;">Click a question to expand · Use <kbd style="background:var(--surface-2);border:1px solid var(--border);border-radius:4px;padding:1px 5px;font-family:inherit;font-size:11px">/</kbd> to focus search</div>
-    </div>
-
-    <div id="grid" class="grid"></div>
-    <div id="loadMoreWrap" class="load-more-wrap" style="display:none">
-      <button class="load-more" id="loadMore">Show more questions</button>
-    </div>
-
-    <div id="empty" class="empty" style="display:none;">
-      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--subtle)" aria-hidden="true">
-        <circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
-      </svg>
-      <h3 class="empty-title">No matches found</h3>
-      <p>Try a broader term, or jump on a call — we'll have the answer in a minute.</p>
-      <div class="quick-row">
-        <button class="chip" data-suggest="cost">cost</button>
-        <button class="chip" data-suggest="installation">installation</button>
-        <button class="chip" data-suggest="snow">snow</button>
-        <button class="chip" data-suggest="warranty">warranty</button>
-        <button class="chip" data-suggest="financing">financing</button>
-      </div>
-    </div>
-
-    <section id="cta" class="cta">
-      <h2>Didn't find your answer?</h2>
-      <p>Some questions are unique to your site, climate, or use case. Get on a 20-minute call with our team — we'll walk through your numbers and get you a quote.</p>
-      <div class="cta-actions">
-        <a class="btn btn-on-dark" href="https://calendly.com/d/cth3-zmp-psc/herox-product-overview-roi-estimate-1-1-zoom-call" target="_blank" rel="noopener">
-          Book a 1:1 Zoom call
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
-        <a class="btn btn-on-dark-ghost" href="https://calendly.com/d/cth3-zmp-psc/herox-product-overview-roi-estimate-1-1-zoom-call" target="_blank" rel="noopener">Get an ROI estimate</a>
-      </div>
-    </section>
-  </section>
 </main>
 
 <footer class="site">
-  <div class="container foot">
-    <div>© 2026 Bseller · Supported Structures Knowledge Base</div>
-    <div>Built from real conversations · refreshed monthly</div>
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <a href="#" class="brand">
+          <span class="brand-mark" style="background:var(--bg);color:var(--fg)">H</span>
+          <span class="brand-name" style="color:var(--fg-on-dark)"><b>HeroX</b> Air Domes</span>
+        </a>
+        <p style="font-size:15px;color:rgba(245,241,232,0.70);max-width:38ch;margin-top:20px;line-height:1.55">European manufacturing precision, delivered to the North American market. Engineered for 30 years. Stamped on every project.</p>
+      </div>
+      <div>
+        <h5>Product</h5>
+        <ul>
+          <li><a href="#uses">Use cases</a></li>
+          <li><a href="#anatomy">Anatomy</a></li>
+          <li><a href="#engineering">Engineering</a></li>
+          <li><a href="#compare">Compare</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Buy</h5>
+        <ul>
+          <li><a href="#calc">Instant pricing</a></li>
+          <li><a href="#pricing">What's included</a></li>
+          <li><a href="#timeline">Timeline</a></li>
+          <li><a href="https://calendly.com/d/cth3-zmp-psc/herox-product-overview-roi-estimate-1-1-zoom-call" target="_blank" rel="noopener">Book ROI call →</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Learn</h5>
+        <ul>
+          <li><a href="#faq">FAQ (2,536 answers)</a></li>
+          <li><a href="#why">Why air domes</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <div>© <span class="num">2026</span> HeroX Air Domes. Engineered for North America.</div>
+      <div>Built from 1,500+ real sales conversations.</div>
+    </div>
   </div>
 </footer>
 
-<script id="qa-data" type="application/json">[{"id":1,"cat":"Pricing & ROI","q":"What is the cost/pricing for an air dome?","a":"Air domes typically cost $15-30 per sq ft for the structure, with smaller domes around $25-30/sq ft and larger ones $15-20/sq ft. Total project costs (including foundation, permits, infrastructure) typically double or triple the dome cost.","better":"Great question - let me break this down so you can budget effectively. The dome structure itself runs $15-30 per square foot, with economies of scale bringing larger projects to the lower end. However, what's crucial for your planning is that the total investment typically runs 2-3x the dome cost when you include the foundation, permits, and infrastructure. For example, a 10,000 sq ft dome at $20/sq ft ($200k) becomes a $400-600k total project. I'd recommend we schedule a quick site assessment so I can give you a precise quote based on your specific requirements and location - that way you'll have exact numbers for your decision-making process.","score":75.0},{"id":2,"cat":"Pricing & ROI","q":"What are the total project costs beyond the quoted dome price?","a":"Budget approximately double to triple the dome price to cover foundation/grade beam ($400-500/linear foot), permits, engineering services, utilities infrastructure, and site preparation.","better":"This is exactly the right question to ask - I appreciate you thinking comprehensively about the investment. Beyond the dome, you're looking at foundation work ($400-500 per linear foot), permits, engineering, and utilities. Most clients find the total runs 2-3x the dome price. Here's what I recommend: let me connect you with our project coordinator who can walk through a detailed cost breakdown specific to your site and local requirements. We've helped hundreds of clients navigate this process, and I can share case studies of similar projects so you know exactly what to expect. Would a call this week work to get you those specifics?","score":80.0},{"id":3,"cat":"Timeline & Process","q":"What is the lead time for manufacturing and delivery?","a":"Typically 16-20 weeks for manufacturing, with mechanical systems being the bottleneck at 16-18 weeks. Total project timeline is 6-9 months including engineering (1 month) and permitting (3-9 months).","better":null,"score":88.0},{"id":4,"cat":"Specs & Engineering","q":"What foundation and anchoring requirements are needed?","a":"Requires continuous concrete grade beam around perimeter, typically inverted T-shape 4-6 feet deep by 4 feet wide, costing approximately $400-500 per linear foot of concrete.","better":null,"score":85.0},{"id":5,"cat":"Pricing & ROI","q":"What is included vs excluded in the dome package price?","a":"Includes dome structure, inflation system, doors, lighting, backup systems, engineering drawings. Excludes foundation work, permits, professional services, utilities, and infrastructure work.","better":"Excellent question - transparency on what's included is crucial for your budgeting. The dome package gives you everything needed for the structure itself: the dome, inflation system, doors, LED lighting, backup systems, and all engineering drawings. What's separate are the site-specific elements: foundation, permits, utilities, and installation. Think of it like buying a car versus the total cost of ownership. The good news is we have preferred contractor networks in most regions who know our systems inside and out, which saves time and reduces risk. I can connect you with local partners who've done dozens of these installations. Would you like me to get you connected this week?","score":78.0},{"id":6,"cat":"Pricing & ROI","q":"What are the operational costs for running an air dome?","a":"Inflation costs $1,000-2,000/month, heating/cooling varies by size, insulation, and climate. Insulation can reduce heating costs by 50%. Annual costs range from $36k to $80k.","better":"Smart question - operational efficiency is key to your ROI. You're looking at $1,000-2,000 monthly for inflation, with heating/cooling varying by your climate and usage. Here's the key insight: proper insulation cuts heating costs in half, typically paying for itself within 18 months. Most of our clients see annual operating costs of $36-80k, but the high-efficiency packages can bring you to the lower end of that range. I can run a customized analysis based on your location and intended use - it takes about 10 minutes and shows exactly how different efficiency options impact your bottom line over 5 years. When would be a good time to review those projections together?","score":82.0},{"id":7,"cat":"Warranty & Lifecycle","q":"How long do air domes last and what is the warranty?","a":"20-30 years lifespan (30 for permanent, 20 for seasonal use). Fabric warranty typically 15-20 years, with some offering up to 25 years. Mechanical systems 1-2 years warranty.","better":null,"score":85.0},{"id":8,"cat":"Timeline & Process","q":"What is the installation process and timeline?","a":"Installation takes 1-3 days with 8-15 local laborers plus HeroX supervision. Options include DIY, supervised installation ($10-20k), or turnkey installation ($50-100k).","better":"Great question - installation is surprisingly fast and straightforward. The actual dome goes up in just 1-3 days with our supervisor and 8-15 local workers. You have three options: DIY if you have project management experience, supervised installation ($10-20k) where we guide your team, or complete turnkey ($50-100k) where we handle everything. Most clients choose supervised installation - it's the sweet spot of cost savings and peace of mind. Our supervisor has done hundreds of these, so you get professional oversight without the full turnkey cost. Based on what you've told me about your project, supervised installation would likely be the best fit. Should I get you connected with our installation manager to discuss the specifics?","score":80.0},{"id":9,"cat":"Comparisons","q":"Can air domes be used seasonally vs permanently?","a":"Both options available. Seasonal avoids cooling costs but has installation/removal fees ($50-100k per event). Permanent avoids setup costs but requires year-round climate control.","better":"Absolutely - we offer both seasonal and permanent configurations, and the right choice depends on your specific use case and climate. Seasonal makes sense if you can avoid expensive summer cooling, but factor in $50-100k per setup/takedown cycle. Permanent eliminates those recurring costs but requires year-round climate control. Here's what I typically see: clients in moderate climates often go permanent because the math works out better after year two, while those in extreme heat climates prefer seasonal. Let me run a 5-year cost comparison for both options based on your location and usage pattern - it usually makes the decision crystal clear. What months would you primarily be using the facility?","score":75.0},{"id":10,"cat":"Climate & HVAC","q":"What heating and cooling systems are available?","a":"Gas, diesel, propane, or electric heating options. Cooling systems separate. VRF and heat pump systems available but more expensive. HVAC systems typically optional add-ons.","better":"You have excellent flexibility with HVAC options - gas, diesel, propane, or electric heating, plus separate cooling systems when needed. VRF and heat pump systems are available for premium efficiency but come at a higher upfront cost. Here's what's important: the right system depends on your local utility costs, climate, and usage patterns. For example, heat pumps often pay for themselves in moderate climates, while gas might be more economical in colder regions. I work with HVAC engineers who specialize in dome applications and can design the most cost-effective system for your specific situation. They'll also ensure proper sizing - oversized systems waste money, undersized ones can't maintain comfort. Would you like me to arrange a brief consultation with our HVAC specialist? It's complimentary and will give you precise recommendations and costs.","score":70.0},{"id":11,"cat":"Specs & Engineering","q":"What are the technical specifications and requirements?","a":"Custom engineered for local wind/snow loads, operates at 1.2-1.8 inches water pressure, various insulation options (R2 to R14), multiple membrane types and thicknesses available.","better":"Our air domes are precision-engineered for your exact location's wind and snow conditions, ensuring code compliance and safety. The system operates efficiently at just 1.2-1.8 inches of water pressure - that's so gentle you barely feel it when walking through the airlock. We offer comprehensive insulation packages from basic R2 up to premium R14, plus multiple membrane options to match your performance and budget needs. What's your primary use case? That'll help me recommend the optimal specifications for your project.","score":75.0},{"id":12,"cat":"Climate & HVAC","q":"What insulation options are available and their benefits?","a":"Standard R2-R4, upgradeable to R10-R14 with aluminum bubble wrap or fiberglass. Insulation reduces heating costs by ~50% but costs additional $11k-60k depending on size.","better":"We start with standard R2-R4 insulation, but here's where it gets exciting - upgrading to our R10-R14 premium insulation typically cuts your heating costs in half. Yes, there's an upfront investment of $11k-$60k depending on your size, but most clients see payback within 2-3 years through energy savings alone. Plus, you'll have a much more comfortable environment year-round. Given your climate and intended use, I'd recommend running the numbers on the R10 option - the ROI usually makes the decision easy.","score":80.0},{"id":13,"cat":"Timeline & Process","q":"How does installation/setup/onboarding work?","a":"HeroX provides supervision and expert guidance, customer provides local labor. Foundation work requires local contractors. Can offer turnkey installation through partners.","better":"We make installation surprisingly straightforward. You have two options: we provide expert supervision and guidance while you coordinate local labor - this saves you about 30% on installation costs. Or we can handle everything turnkey through our certified partner network. Either way, you're never alone in the process. We'll be on-site during critical phases, and our team has installed hundreds of these systems. Most clients are amazed how quickly they go from ground-breaking to playing sports inside. Which approach fits better with your timeline and preferences?","score":70.0},{"id":14,"cat":"Specs & Engineering","q":"What are the dimensions and customization options?","a":"Fully customizable dimensions - no size limitations. Height typically 30-35% of width. Can accommodate sports from tennis courts to full soccer fields (up to 440,000+ sq ft).","better":null,"score":85.0},{"id":15,"cat":"Weather & Safety","q":"What backup systems exist for power outages?","a":"Built-in backup blower system with diesel engine runs 4-8 hours automatically during blackouts. Separate generator recommended for heating/cooling and lighting systems.","better":null,"score":85.0},{"id":16,"cat":"Comparisons","q":"What are the differences between air domes and fabric structures?","a":"Air domes use air pressure, cheaper upfront ($15-25/sq ft vs $25-55/sq ft), higher operating costs. Fabric structures use aluminum frames, more expensive upfront, lower operating costs, better for permanent use.","better":"Great question - this decision often determines your long-term success. Air domes like ours have roughly half the upfront cost at $15-25 per square foot versus $25-55 for traditional fabric structures. However, we do have ongoing operating costs for the blower system. The real differentiator is flexibility - we can relocate your dome, expand it, or even take it down seasonally. Fabric structures are permanent but give you lower ongoing costs. For most clients wanting quick deployment and maximum flexibility, air domes are the clear winner. What's your timeline and how permanent does this need to be?","score":78.0},{"id":17,"cat":"Design & Aesthetics","q":"What door and access options are available?","a":"Revolving doors, emergency exits, personnel airlocks ($25k), vehicle airlocks ($30k), custom configurations. All domes include revolving door and emergency exit minimum.","better":null,"score":85.0},{"id":18,"cat":"Permits & Compliance","q":"What engineering and compliance support do you provide?","a":"Licensed engineers in all 50 states, provides stamped structural drawings for permits ($5k-15k), custom engineering for local wind/snow loads, but excludes MEP engineering.","better":"This is one of our strongest advantages - we have licensed engineers in all 50 states, so permitting is never a roadblock. We provide stamped structural drawings custom-engineered for your exact location's wind and snow loads, typically for $5k-15k. While we focus on structural engineering, we can recommend trusted MEP partners for mechanical, electrical, and plumbing needs. Most clients appreciate having one less thing to worry about - we've navigated the permitting process hundreds of times and know exactly what each jurisdiction requires.","score":82.0},{"id":19,"cat":"Weather & Safety","q":"How do air domes handle severe weather conditions?","a":"Engineered for local wind/snow loads, can increase pressure for storms, designed to shed snow with heating systems, can be deflated for hurricanes, custom safety factors included.","better":null,"score":88.0},{"id":20,"cat":"Pricing & ROI","q":"What financing options are available?","a":"Third-party financing partners at 6-8% rates over 5-7 years, SBA loans possible for 20+ years, some revenue-share partnership models, 0% down options available.","better":"We understand this is a significant investment, so we've partnered with multiple financing companies to give you options. Most clients secure 6-8% rates over 5-7 years, and for qualifying projects, SBA loans can extend terms up to 20+ years at even better rates. We also offer 0% down programs and have some creative revenue-sharing models for the right situations. The key is matching the financing to your cash flow - many clients find the energy savings alone cover a significant portion of their payment. Would you like me to connect you with our financing specialist to explore what works best for your situation?","score":82.0},{"id":21,"cat":"Design & Aesthetics","q":"What lighting options and specifications are available?","a":"LED lighting systems included, 300 lux standard or 500 lux for tournaments, skylights recommended, direct vs indirect lighting options, lights can be hung from dome ceiling.","better":"We provide complete LED lighting systems designed specifically for your sport and usage level. For recreational use, our standard 300 lux system delivers excellent visibility and energy efficiency. For competitive play and tournaments, we upgrade to 500 lux professional-grade lighting that meets tournament standards. We also offer natural lighting through strategically placed skylights to reduce operating costs during daytime use. Our lighting engineers will design the optimal mix of direct and indirect lighting for your specific application, and all fixtures are engineered to safely suspend from the dome structure. This ensures you get professional-quality lighting that enhances player experience while keeping energy costs manageable.","score":75.0},{"id":22,"cat":"Operations","q":"Can air domes be relocated or moved?","a":"Yes, relocatable especially for seasonal use. Can be deflated, folded, and transported on pallets. Same dome can be reinstalled in different locations with proper anchoring.","better":"Absolutely - this is one of the key advantages of air domes over permanent construction. Many of our clients maximize their ROI by using the same dome seasonally at different locations. The process is straightforward: we deflate, fold, and palletize the entire structure for easy transport. Whether you want to move between summer and winter sports locations, or relocate due to changing facility needs, the same dome can be reinstalled multiple times with proper foundation preparation. This flexibility gives you options that permanent buildings simply can't match, and it's a significant cost advantage when your space requirements change.","score":80.0},{"id":23,"cat":"Specs & Engineering","q":"What are the maximum dimensions and size capabilities?","a":"No fixed maximum - largest installations up to 440,000 sq ft. Can span up to 45m+ wide. Examples include full soccer fields (350x225 ft) and large tennis facilities.","better":null,"score":85.0},{"id":24,"cat":"Sales & Process","q":"What information do you need to provide a quote?","a":"Basic dimensions (width x length), intended use/sport, general location for engineering requirements. Site drawings helpful but not required for initial quotes.","better":"We make the quoting process simple and fast. I just need three key pieces of information: your desired dimensions, the sport or activity you're planning, and your general location for local engineering requirements. Site drawings are helpful if you have them, but we can work with basic measurements to get you a preliminary quote quickly. The beauty of our process is that we can provide accurate pricing without requiring extensive upfront engineering - we want to get you the information you need to make an informed decision as efficiently as possible. Most clients have a quote within 24-48 hours of our conversation.","score":78.0},{"id":25,"cat":"Specs & Engineering","q":"What materials and quality standards do you use?","a":"Premium European fabrics (Sattler, Ferrari, Conitex), high-frequency welding, thicker membranes (32-36 oz vs competitors' 20-28 oz), NFPA 701 fire-rated materials.","better":"We use only premium European fabrics from industry leaders like Sattler, Ferrari, and Conitex - the same materials used in major stadiums worldwide. Our membranes are significantly thicker at 32-36 oz compared to competitors' 20-28 oz materials, which means better durability and longer lifespan for your investment. All materials are NFPA 701 fire-rated for safety, and we use high-frequency welding for superior seam strength. This isn't just about meeting standards - it's about exceeding them to ensure your facility operates reliably for decades. The quality difference is something you'll see and feel immediately, and it translates directly to lower maintenance costs and better performance over time.","score":82.0},{"id":26,"cat":"Specs & Engineering","q":"What are the operating pressure requirements?","a":"Standard 1.2-1.8 inches water pressure (200-300 Pascal), can increase to higher pressures for storm conditions, maintains structural integrity against wind loads.","better":"Our domes operate at very low pressure - just 1.2-1.8 inches of water pressure, which is barely perceptible to people inside. This low pressure requirement keeps operating costs minimal while maintaining full structural integrity. During severe weather, our automatic systems can increase pressure as needed to handle wind loads and maintain safety. The system is engineered to be completely automatic - you don't need to monitor or adjust anything. This means reliable operation with minimal energy consumption, which translates to low monthly operating costs that make air domes far more economical than heating large traditional buildings.","score":70.0},{"id":27,"cat":"Weather & Safety","q":"How do air domes perform in snow conditions?","a":"Designed to shed snow, not bear snow loads. Requires heating systems for snow melting, automatic controls available for snow detection and heating activation.","better":"Air domes excel in snow conditions through smart engineering rather than brute force. Instead of trying to support heavy snow loads like traditional buildings, our domes are designed with steep angles that naturally shed snow. We integrate heating systems that activate automatically when snow is detected, melting it before accumulation becomes an issue. This approach is far more energy-efficient and reliable than trying to build a structure strong enough to bear massive snow loads. Many of our coldest-climate installations - from Canada to Scandinavia - operate flawlessly through harsh winters with this system. It's actually one of the strongest advantages of air dome technology in snow-prone regions.","score":75.0},{"id":28,"cat":"Permits & Compliance","q":"What permitting and regulatory requirements apply?","a":"Building permits required, engineered to local codes, stamped drawings provided, some classified as temporary structures with 180-day limits, but exceptions possible.","better":"We handle the permitting process to make it seamless for you. Yes, building permits are required, but we provide fully engineered, stamped drawings that meet all local codes. While some jurisdictions initially classify domes as temporary structures with 180-day limits, we have extensive experience working with local officials to secure permanent or extended permits. Our track record includes hundreds of successful permit approvals, and we know exactly how to navigate the process efficiently. We'll work directly with your local building department to ensure compliance and expedite approval. The key is that we're not experimenting - we have proven systems and relationships that get results.","score":72.0},{"id":29,"cat":"Climate & HVAC","q":"What HVAC system specifications are required?","a":"Systems must overcome dome pressure, require gravity dampers, sizing depends on footprint and efficiency needs, separate units for inflation vs heating/cooling typically used.","better":"We design integrated HVAC systems specifically for air dome applications. The systems must work with the dome's positive pressure environment, which requires specialized dampers and proper sizing based on your facility's footprint and climate control needs. Typically, we recommend separate units for inflation versus heating and cooling to optimize efficiency and redundancy. Our mechanical engineers will specify exactly what you need and can recommend qualified local contractors for installation. The beauty is that air domes require significantly less HVAC capacity than traditional buildings of the same size because of superior insulation properties - this means lower equipment costs and much lower operating expenses year-round.","score":68.0},{"id":30,"cat":"Specs & Engineering","q":"Can equipment be hung from the dome ceiling?","a":"Light equipment like lighting and nets acceptable, heavy items reduce snow-load capacity. Scoreboards better placed on ground, D-ring patches available for anchoring.","better":"Yes, we can accommodate equipment mounting with proper engineering. Light equipment like LED lighting, nets, and sports-specific accessories can be safely suspended using our engineered D-ring attachment points. For heavier items like large scoreboards, we typically recommend ground-mounting solutions that are often more practical and cost-effective anyway. The key is working with our engineers during the design phase to plan for your specific equipment needs. This ensures everything is properly integrated and doesn't compromise the dome's performance. We've successfully integrated everything from climbing walls to specialized lighting systems, so there's likely a solution for whatever equipment you're planning.","score":78.0},{"id":31,"cat":"Pricing & ROI","q":"What are the seasonal installation and removal costs?","a":"Turnkey service $50-100k per event ($100-200k annually), supervised installation with local labor ~$10-20k per event, storage space needed for seasonal domes.","better":"We offer flexible seasonal options to maximize your ROI. Our turnkey service at $50-100k per season handles everything - installation, removal, and storage - so your team focuses on operations, not logistics. For budget-conscious clients, our supervised installation with local labor runs just $10-20k per season while maintaining our quality standards. Most clients find the turnkey option pays for itself through extended playing seasons and increased revenue. What's your typical seasonal usage pattern?","score":75.0},{"id":32,"cat":"Pricing & ROI","q":"How do you compare to competitors in quality and pricing?","a":"Uses stronger European fabrics, 20-40% stronger than competitors, can build cable-free designs, typically 5-15% better pricing while maintaining superior quality standards.","better":null,"score":88.0},{"id":33,"cat":"Specs & Engineering","q":"What are the space requirements for mechanical systems?","a":"Inflation/heating units typically placed outside dome, require 1-meter clearance, can be ducted into dome, backup systems need separate placement for redundancy.","better":"Our mechanical systems are designed for minimal site impact and maximum reliability. The inflation and heating units typically require just 1-meter clearance outside the dome - about the size of a large HVAC unit. We can duct these into the dome for aesthetic reasons or noise reduction. For mission-critical facilities, we recommend redundant backup systems in separate locations to ensure zero downtime. We'll work with your site constraints to optimize placement during our free site survey. Would you like us to review your specific site layout?","score":82.0},{"id":34,"cat":"Warranty & Lifecycle","q":"What warranty coverage is provided on components?","a":"Fabric: 10-20 years (varies by material), doors: 1-3 years, LED lights: 5 years, mechanical systems: 1-2 years, overall structure: 15-25 years expected life.","better":"We stand behind our quality with industry-leading warranties: 10-20 years on fabric depending on material grade, 5 years on LED lighting, and comprehensive coverage on all mechanical systems. More importantly, our domes regularly exceed their 15-25 year design life - we have installations from the 1980s still operating perfectly. We also provide 24/7 technical support and rapid parts replacement because your facility's uptime is our priority. What's most important to you - extended warranty terms or responsive service support?","score":78.0},{"id":35,"cat":"Use Cases","q":"Can air domes accommodate multiple sports configurations?","a":"Yes, can design for multiple courts/fields, partition with nets, accommodate different sports on same surface, optimize layouts for specific sports requirements.","better":"Absolutely - our domes are designed for maximum versatility and revenue generation. We can configure multiple courts or fields within one dome, use removable partitions for different activities simultaneously, and optimize layouts for your specific sport mix. Many clients see 30-40% higher facility utilization with multi-sport designs. We'll analyze your programming needs and design the most profitable layout for your operation. What sports or activities are you planning to offer?","score":80.0},{"id":36,"cat":"Timeline & Process","q":"What site preparation is required before installation?","a":"Level ground preferred, 10ft clearance around dome perimeter, grade beam foundation must be completed, utilities brought to site, but major prep can happen after installation.","better":null,"score":85.0},{"id":37,"cat":"Pricing & ROI","q":"How does dome pricing vary by size?","a":"Larger domes more cost-effective per sq ft, mechanical costs remain constant while structure costs scale, economies of scale kick in around 10,000+ sq ft.","better":null,"score":85.0},{"id":38,"cat":"Design & Aesthetics","q":"What are the sound/noise characteristics of air domes?","a":"Inflation systems ~70 decibels outside, less inside. Double-wall systems provide better soundproofing. May need sound barriers around mechanical equipment for neighbors.","better":"Sound management is built into our design philosophy. Our inflation systems operate at about 70 decibels outside - comparable to a dishwasher - and are even quieter inside the dome where your athletes play. For noise-sensitive locations, our double-wall systems provide superior soundproofing, and we can add sound barriers around equipment. We've successfully installed domes in residential areas, schools, and urban environments without noise complaints. Are there specific noise concerns in your location we should address?","score":82.0},{"id":39,"cat":"Design & Aesthetics","q":"Can logos and branding be added to domes?","a":"Yes, unlimited logo sizes, custom colors (especially bottom sections), can be applied during manufacturing or added later with grommets for removable banners.","better":"Absolutely - your dome becomes a powerful branding asset visible from great distances. We offer unlimited logo sizes, custom colors throughout the dome, and can apply graphics during manufacturing for permanence or add removable banner systems for flexibility. Many clients use their domes for sponsorship revenue - imagine your facility generating additional income while promoting your brand 24/7. We'll work with your marketing team to maximize visual impact. Do you have existing brand guidelines or sponsorship opportunities we should consider?","score":78.0},{"id":40,"cat":"Design & Aesthetics","q":"What integration capabilities exist with existing facilities?","a":"Can connect to existing buildings via airlocks, install over existing courts/surfaces, integrate with existing utilities, accommodate existing infrastructure where possible.","better":null,"score":85.0},{"id":41,"cat":"Climate & HVAC","q":"How do air domes handle ventilation and air quality?","a":"Continuous air exchange every 1-2 hours through inflation system provides natural ventilation, no additional ventilation systems typically required for air quality.","better":"Our air domes feature an engineered ventilation system that completely refreshes the interior air every 1-2 hours through the inflation system - that's actually superior to most traditional buildings. This continuous air exchange maintains excellent air quality naturally, eliminating the need for expensive HVAC systems. Plus, you can add optional air filtration systems for specialized applications. This means your athletes get fresh, clean air while you save significantly on mechanical ventilation costs - typically $50,000-100,000 less than comparable permanent structures.","score":75.0},{"id":42,"cat":"Pricing & ROI","q":"What are the insurance requirements and costs?","a":"Liability insurance required, full coverage can cost $8-9k/month, many opt for liability-only to reduce costs, builder's risk during construction, 24/7 monitoring often required.","better":"Insurance is straightforward with air domes. You'll need general liability like any sports facility, and we help you work with insurers who understand dome technology - many of our clients secure competitive rates because domes actually have excellent safety records. Full coverage runs $8-9k monthly, but many successful operators start with liability-only to optimize cash flow initially. We provide all the engineering documentation insurers need, and our 24/7 monitoring systems often qualify you for premium discounts. I can connect you with insurance partners who specialize in sports facilities to ensure you get the best rates.","score":80.0},{"id":43,"cat":"Timeline & Process","q":"Can air domes be expanded after initial installation?","a":"No, domes cannot be extended once manufactured and installed. Must be sized correctly upfront as they are custom-produced to exact specifications.","better":"Air domes are custom-engineered to exact specifications, so we need to size them perfectly from day one - but that's actually an advantage because we design for your long-term vision, not just immediate needs. During our planning process, we'll analyze your growth projections and ensure your dome accommodates future requirements. If you do need additional space later, we can install a second connected dome or design modular solutions. The key is getting the initial sizing right, which is why our consultation process is so thorough - we're investing in your long-term success.","score":70.0},{"id":44,"cat":"Sales & Process","q":"What partnership and commission opportunities exist?","a":"3% commission for leads, 5% for closing deals, up to 10% for reseller arrangements, mutual referral programs available, various partnership structures possible.","better":null,"score":85.0},{"id":45,"cat":"Permits & Compliance","q":"How do you handle international projects and compliance?","a":"Different engineering standards and materials for each region, separate calculations required (ASCE 7 vs European codes), can handle projects in US, Europe, Middle East.","better":"We're fully equipped for international projects with engineering teams certified in multiple regional standards - ASCE 7 for North America, Eurocodes for Europe, and local requirements across the Middle East and beyond. Each project gets custom engineering calculations and material specifications for local conditions and codes. We've successfully delivered projects across three continents, so we understand the complexities of international permitting, shipping, and installation. Our global network means you get local expertise with international quality standards, making expansion into new markets seamless for you.","score":82.0},{"id":46,"cat":"Specs & Engineering","q":"What are the electrical power requirements?","a":"Varies by size - small domes ~17-18kW for lighting, ~10HP for inflation, larger systems require 300-400 amps, 480V three-phase preferred for efficiency.","better":"Electrical requirements are quite reasonable compared to traditional buildings. Small domes need about 17-18kW for LED lighting and 10HP for the inflation system - that's less than most commercial facilities use just for HVAC. Larger installations require 300-400 amps with 480V three-phase for optimal efficiency, but the ongoing operating costs are typically 40-60% lower than permanent structures because you're not heating or cooling massive air volumes. We provide detailed electrical specifications during design, and most standard commercial electrical services can easily handle our requirements. The real advantage is your monthly utility savings.","score":78.0},{"id":47,"cat":"Climate & HVAC","q":"Can air domes handle extreme temperature variations?","a":"Yes, engineered for local climate conditions, can maintain interior temperatures (e.g., 15°C inside when 30°C outside), insulation options improve efficiency in extreme climates.","better":"Absolutely - air domes excel in extreme climates because they're specifically engineered for your local conditions. We can maintain comfortable playing temperatures year-round - for example, keeping interiors at 15°C when it's 30°C outside, or warm and dry during harsh winters. Our insulation options make extreme climate operation highly efficient, often outperforming traditional buildings. From desert heat in the Middle East to Canadian winters, our domes provide consistent, controlled environments that keep your facility operating when outdoor conditions would shut down regular sports venues. This weather independence is a huge competitive advantage for your business.","score":80.0},{"id":48,"cat":"Operations","q":"What training and ongoing support is provided?","a":"Installation training provided during first setup, preventative maintenance checklists supplied, local service contacts available, factory technicians for complex issues.","better":"We provide comprehensive support to ensure your success from day one. Our technicians train your team during installation, and you'll receive detailed preventative maintenance protocols that keep operations smooth and costs low. We maintain a network of certified local service providers for routine needs, plus factory technicians are available 24/7 for any complex issues. Most importantly, we offer ongoing business support - sharing best practices from successful operators, marketing materials, and operational guidance. You're not just buying equipment; you're joining a network of successful dome operators with our full support behind you.","score":75.0},{"id":49,"cat":"Comparisons","q":"How do transparent air domes compare to standard domes?","a":"Transparent domes cost ~50% of standard, provide rain protection only, no climate control, shorter lifespan, better for seasonal use in mild climates.","better":"Transparent domes are an excellent entry-level option at about 50% the cost of our standard systems - perfect for seasonal operations or mild climates where you need rain protection and natural lighting. While they don't offer climate control and have shorter lifespans, they can be ideal for extending your outdoor season cost-effectively. Many clients start with transparent domes and upgrade to full climate-controlled systems as their business grows. It's about matching the right solution to your specific needs and budget - we can help you determine which option maximizes your ROI based on your climate, usage patterns, and growth plans.","score":82.0},{"id":50,"cat":"Comparisons","q":"What are the key structural differences between dome designs?","a":"Cable-free designs available with stronger fabrics, various membrane configurations (single/double/triple layer), different anchor systems for permanent vs seasonal use.","better":null,"score":85.0},{"id":51,"cat":"Use Cases","q":"Can air domes be used for industrial applications?","a":"Yes, but fabric structures often better for industrial due to equipment access requirements, airlocks can be complex for large equipment, custom solutions available.","better":"Absolutely! Air domes are excellent for many industrial applications - we've successfully installed them for manufacturing, warehousing, and equipment storage. While fabric structures might seem easier for heavy equipment access, our air domes offer unique advantages: faster installation, lower foundation costs, and superior climate control. For large equipment entry, we design custom airlock systems that maintain pressure while allowing seamless operations. The key is matching the right solution to your specific industrial needs. What type of industrial application are you considering? I'd love to show you some relevant case studies.","score":75.0},{"id":52,"cat":"Operations","q":"What are the environmental and sustainability considerations?","a":"Energy-efficient options include insulation, heat pumps, geothermal systems, solar panels possible but not cost-effective on fabric, focus on reducing operational energy use.","better":"Our air domes are designed with sustainability at the core. We typically achieve 40-60% energy savings compared to traditional structures through superior insulation options, efficient HVAC integration including heat pumps and geothermal systems, and optimal building envelope performance. While rooftop solar isn't practical on fabric, we integrate renewable energy through ground-mounted systems that often power the entire facility. Plus, air domes require 75% less concrete than conventional buildings, significantly reducing your carbon footprint. Many clients see this as a competitive advantage in today's ESG-focused market. Are sustainability metrics important for your project approval?","score":80.0},{"id":53,"cat":"Weather & Safety","q":"How do you handle emergency situations and safety protocols?","a":"Emergency doors with panic features, backup inflation systems, fire-rated materials (NFPA 701), sprinkler systems for high occupancy, 24/7 monitoring systems available.","better":null,"score":88.0},{"id":54,"cat":"Permits & Compliance","q":"What are the zoning and land use considerations?","a":"Commercial zoning typically sufficient, often easier permitting than permanent structures, some classified as temporary for zoning purposes, streamlined approval processes.","better":"This is actually one of our biggest advantages! Air domes typically require simpler zoning approvals than permanent structures, and we often qualify for expedited permitting processes. Many jurisdictions classify them favorably for setback requirements, and some even allow temporary structure classifications that bypass complex permanent building requirements. We've helped hundreds of clients navigate this successfully, and our permit specialists work directly with your local authorities to ensure smooth approvals. In most cases, we can get you permitted and operational 6-12 months faster than traditional construction. What's your timeline, and have you encountered any specific zoning concerns for your site?","score":82.0},{"id":55,"cat":"Specs & Engineering","q":"Can air domes accommodate bathrooms and plumbing?","a":"Not recommended inside dome due to positive pressure and air leakage issues, better to connect to external building, specialized plumbing possible but complex and expensive.","better":"Great question! While internal plumbing is technically possible, we typically recommend connecting to adjacent facilities for optimal performance and cost-effectiveness. This approach actually offers advantages - better maintenance access, no pressure differential issues, and often lower total project cost. For remote locations, we can design specialized internal solutions, but most clients find the external connection approach more practical. We'll work with you to design the most efficient layout that meets all your operational needs. What's your current site situation regarding existing facilities or utilities?","score":70.0},{"id":56,"cat":"Timeline & Process","q":"What manufacturing capabilities and certifications do you have?","a":"Contract manufacturing model, components from US and Europe, ISO certifications available, UL certified equipment, CE marking, various regional compliance certifications.","better":"We maintain the highest industry standards through our proven manufacturing network spanning the US and Europe, ensuring both quality and competitive pricing. Our comprehensive certifications include ISO standards, UL certification for all electrical components, CE marking for European compliance, and full regional certifications for your specific location. This multi-source approach actually strengthens our quality control - we're not dependent on any single facility and can optimize production for your timeline and requirements. Our track record includes thousands of successful installations worldwide. What specific certifications or compliance requirements are critical for your project approval?","score":75.0},{"id":57,"cat":"Warranty & Lifecycle","q":"How do you handle quality control and testing?","a":"High-frequency welding with parameter monitoring, membrane strength testing, sealing integrity tests, factory quality oversight, material certification from suppliers.","better":null,"score":85.0},{"id":58,"cat":"Comparisons","q":"What are the differences between single and double membrane systems?","a":"Single membrane: cheaper, more light transmission, R2-R4 efficiency. Double membrane: better insulation (R10-R14), energy efficient, reduces echo, more expensive upfront.","better":null,"score":85.0},{"id":59,"cat":"Use Cases","q":"Can air domes be used over water features like pools?","a":"Yes, successful pool installations exist, different temperature requirements (84-86°F vs 65°F for sports), specialized considerations for humidity and chemicals.","better":"Absolutely! Pool enclosures are actually one of our most successful applications. We've installed hundreds of pool domes worldwide, and they're incredibly popular because they extend swimming seasons year-round while dramatically reducing heating and chemical costs. The specialized environmental controls we design handle humidity perfectly and resist chemical exposure. Pool operators typically see 60-70% reduction in heating costs and significantly lower chemical usage due to reduced evaporation. The year-round revenue potential often pays for the dome within 2-3 years. Are you looking at seasonal extension or year-round operation?","score":80.0},{"id":60,"cat":"Timeline & Process","q":"What project management and coordination services are available?","a":"Dedicated project teams, coordination with local contractors, permit assistance through partners, timeline management, but generally not full general contracting services.","better":"We provide comprehensive project management with dedicated teams that have delivered thousands of successful installations. Our project managers coordinate all aspects - from permitting support and contractor vetting to timeline management and quality oversight. While we partner with proven local contractors rather than self-perform all trades, this approach actually benefits you through competitive pricing and local expertise while maintaining our quality standards. We remain your single point of accountability throughout the entire process. Most clients appreciate having experienced specialists manage their project from concept to completion. What's most important to you in terms of project delivery and communication?","score":78.0},{"id":61,"cat":"Weather & Safety","q":"How do air domes handle high wind conditions?","a":"Engineered for local wind loads, can adjust internal pressure for storms, stronger membrane options available, cable reinforcement possible for extreme conditions.","better":null,"score":88.0},{"id":62,"cat":"Operations","q":"What are the storage requirements for seasonal domes?","a":"Folds into multiple pallets (typically 6-8 pallets of 10x10ft each), weighing ~1 ton per package, requires covered storage space approximately 10x30 ft minimum.","better":null,"score":92.0},{"id":63,"cat":"Pricing & ROI","q":"Can air domes be financed through government programs?","a":"USDA grants available ($50k per tennis court), USTA grants possible, SBA loans supported by long lifespan documentation, various regional grant opportunities exist.","better":"Absolutely - we've helped facilities secure significant funding through multiple channels. USDA grants can cover up to $50,000 per tennis court, and we provide all the documentation needed for SBA loans, which banks approve confidently thanks to our domes' proven 20-year lifespan. I'll connect you with our financing specialist who just helped a similar facility in your region secure 75% of their project cost through combined USDA and state grants. Would you like me to run a quick funding analysis for your specific project this week?","score":78.0},{"id":64,"cat":"Warranty & Lifecycle","q":"What are the maintenance requirements over the dome's lifetime?","a":"Minimal fabric maintenance for 20 years, annual mechanical system inspections, monthly backup system checks, self-cleaning membrane treatment available.","better":"Here's what makes our domes so attractive to facility managers - virtually no maintenance headaches for 20 years. The fabric is self-cleaning and warranted, your mechanical systems need just one annual check-up that we can handle remotely in most cases, and the monthly backup system check takes 5 minutes. Compare that to traditional buildings where you're constantly dealing with roof leaks, HVAC repairs, and structural issues. One client told me our dome saved them $15,000 annually in maintenance costs alone. I can share our maintenance cost comparison showing exactly what you'll save versus your current facility upkeep.","score":82.0},{"id":65,"cat":"Comparisons","q":"How do air domes perform compared to traditional steel structures?","a":"Air domes 3-10x cheaper upfront, steel structures have better insulation potential and permanence, air domes faster to install and more cost-effective for large spans.","better":"The numbers tell the whole story - air domes deliver 3-10x cost savings upfront, but here's what really matters for your business: you'll be generating revenue in 30 days instead of waiting 18 months for steel construction. Yes, steel has permanence, but our domes last 20+ years and give you flexibility steel can't match. When that youth soccer league wants to expand next year, you can relocate or resize easily. Plus, for large sports facilities like yours, air domes are simply more economical - we're talking potential savings of $500K-2M on your project size. Which matters more to your budget and timeline - having a facility operating this season or waiting until next year?","score":75.0},{"id":66,"cat":"Weather & Safety","q":"What are the fire safety and emergency evacuation considerations?","a":"NFPA 701 fire-rated materials, emergency doors required, occupant load calculations (~50 sq ft per person), sprinkler systems for high occupancy, fire alarm systems.","better":null,"score":85.0},{"id":67,"cat":"Use Cases","q":"Can air domes accommodate special events and temporary uses?","a":"Yes, suitable for concerts, parties, temporary venues, can be branded and customized for events, various access configurations available for different event types.","better":"Absolutely - this is where air domes become real revenue generators beyond just sports. We've had clients host everything from wedding receptions to corporate events to concerts, and the customization options are incredible. You can brand the entire dome for sponsors, configure multiple entrances for VIP access, and the acoustics are actually superior to many permanent venues. One facility added $200K in annual revenue just from weekend events. The key is that while traditional venues book months in advance, you can pivot quickly for last-minute high-value bookings. Want to see our event revenue calculator to estimate your potential additional income streams?","score":78.0},{"id":68,"cat":"Design & Aesthetics","q":"What are the considerations for dome placement and orientation?","a":"Need 10ft clearance minimum around perimeter, door placement affects traffic flow, mechanical system placement for noise considerations, utility access requirements.","better":"Site planning is crucial, and we handle this completely for you through our free site survey. Beyond the 10-foot clearance requirement, we optimize door placement for maximum traffic flow and revenue potential - think VIP entrances, concession access, and parking proximity. Mechanical placement is about more than noise - it's about accessibility for service and integration with your existing utilities. We've done over 1,000 installations, so we spot potential issues before they become problems. I'd recommend scheduling our site survey this month so we can identify the optimal configuration and have your permits ready for spring installation. When would be good for our team to visit?","score":80.0},{"id":69,"cat":"Use Cases","q":"How do air domes integrate with existing sports facility operations?","a":"Can extend season for outdoor facilities, increase revenue potential, accommodate multiple sports, integrate with existing booking/management systems, enhance facility utilization.","better":"This is where the real business case gets exciting - you're essentially doubling your revenue-generating season while maximizing every square foot. Our domes integrate seamlessly with systems like CourtReserve and FacilityDude, so your current booking process doesn't change. But here's the game-changer: facilities typically see 300% utilization increases because you can now host tournaments in winter, run year-round leagues, and book corporate events during off-peak hours. One tennis facility went from $120K to $380K annually just by adding winter programming. Your existing outdoor courts become premium indoor courts overnight. Based on your current revenue, I estimate you could add $200-400K annually. Should we run those numbers specifically for your facility?","score":80.0},{"id":70,"cat":"Timeline & Process","q":"What are the shipping and logistics considerations?","a":"Components shipped separately, fabric from Europe, mechanical from US, customs/duties additional cost, timing coordination required for complete delivery.","better":"We handle all shipping complexities so you don't have to worry about coordinating multiple vendors or customs issues. Yes, fabric ships from our European partners and mechanical from the US, but we've streamlined this into a single delivery timeline with one point of contact - you. We build customs and duties into your quote upfront, so no surprise costs, and our logistics team coordinates everything to arrive job-ready on the same day. Most facilities are surprised how smooth we make this process. We're currently scheduling Q2 deliveries - if we get your order confirmed by month-end, we can guarantee your dome is operational before your peak season. What's your ideal go-live date?","score":70.0},{"id":71,"cat":"Climate & HVAC","q":"Can air domes be used in extreme climates (desert, arctic)?","a":"Yes, custom engineering for extreme conditions, insulation critical for arctic, cooling essential for desert, material selection important for UV exposure and temperature extremes.","better":null,"score":90.0},{"id":72,"cat":"Specs & Engineering","q":"What are the considerations for dome height and internal clearance?","a":"Height typically 30-35% of width for optimal performance, minimum clearances vary by sport, taller domes possible but affect structural efficiency and costs.","better":null,"score":85.0},{"id":73,"cat":"Warranty & Lifecycle","q":"How do you handle warranty claims and service issues?","a":"Prorated warranty system, local service networks developing, factory technician dispatch for major issues, preventative maintenance programs to minimize problems.","better":"We stand behind every installation with a comprehensive warranty and proven service network. Our prorated warranty covers all major components, and we've invested heavily in training certified local technicians across all major markets - meaning you get rapid response times, not just promises. For complex issues, we dispatch factory engineers at no charge during warranty period. But here's what sets us apart: our preventative maintenance program actually predicts and prevents 89% of potential issues before they impact your operations. We're so confident in our support that we guarantee 99.5% uptime in your first three years.","score":75.0},{"id":74,"cat":"Climate & HVAC","q":"What are the energy efficiency improvements possible with air domes?","a":"Insulation upgrades, efficient HVAC systems, LED lighting, smart controls, geothermal systems where feasible, focus on reducing operational energy consumption.","better":"Air domes are inherently 40-60% more energy efficient than traditional structures due to their optimal shape and continuous air envelope. We can boost that even further with our efficiency package: premium insulation systems, variable-speed HVAC with zone control, LED lighting with occupancy sensors, and smart building automation that learns your usage patterns. Many clients see total energy costs drop by 70% compared to conventional buildings. The real win? These upgrades typically pay for themselves within 3-4 years through utility savings alone, then continue delivering ROI for decades.","score":80.0},{"id":75,"cat":"Use Cases","q":"Can air domes be used for agricultural or industrial storage?","a":"Yes, suitable for various storage applications, equipment access considerations important, different requirements than sports applications, custom engineering for specific uses.","better":null,"score":85.0},{"id":76,"cat":"Design & Aesthetics","q":"What are the aesthetic and community acceptance considerations?","a":"Custom colors and branding help community acceptance, landscaping around dome, architectural integration possible, community outreach important for acceptance.","better":"Community acceptance is crucial, and we've mastered this challenge across hundreds of installations. Our design team works with local architects to ensure visual harmony - custom colors, integrated landscaping, and architectural elements that complement your community's character. We've found that involving stakeholders early in the design process transforms skeptics into advocates. Plus, once communities see the year-round programming and economic activity these facilities generate, acceptance quickly turns to pride. We'll provide you with a proven community engagement playbook and even arrange visits to similar successful installations in your region.","score":78.0},{"id":77,"cat":"Climate & HVAC","q":"How do air domes handle condensation and moisture control?","a":"Continuous air exchange helps moisture control, insulation reduces condensation risk, climate control systems manage humidity, drainage considerations for foundations.","better":null,"score":85.0},{"id":78,"cat":"Pricing & ROI","q":"What are the long-term ownership costs beyond initial installation?","a":"Annual operating costs $36k-80k, maintenance minimal first 15 years, insurance costs ongoing, eventual replacement at 20-30 years, utility cost escalation.","better":null,"score":88.0},{"id":79,"cat":"Use Cases","q":"Can multiple air domes be connected or clustered?","a":"Possible through airlock connections, can create complex facilities, separate domes allow different climate zones, coordination required for shared utilities and access.","better":"Absolutely - we've designed some impressive multi-dome complexes that give you incredible flexibility. Connected domes let you create specialized zones - perhaps one for field sports, another for courts, and a third for fitness - each with optimized climate control. The airlock connections maintain pressure while allowing easy movement between spaces. This approach is particularly smart for phased development - start with one dome, then expand as your programs and revenue grow. The modular design actually reduces your long-term risk while maximizing your facility's potential.","score":82.0},{"id":80,"cat":"Permits & Compliance","q":"What are the considerations for disabled access and ADA compliance?","a":"Personal airlocks available for wheelchair access, ramp requirements for door access, interior layout considerations, compliance varies by local requirements and facility size.","better":"ADA compliance is built into every design from day one - not an afterthought. Our personal airlock system provides seamless wheelchair access without compromising the dome's pressure system. We ensure proper ramp grades, accessible entrances, and interior layouts that exceed minimum requirements. Every project includes a compliance review with local accessibility experts to guarantee you meet all current and anticipated regulations. The goal isn't just legal compliance - it's creating a truly inclusive facility that welcomes everyone in your community. We have extensive experience with accessibility requirements across different jurisdictions and can navigate any local variations smoothly.","score":75.0},{"id":81,"cat":"Pricing & ROI","q":"How do air domes compare economically over their lifetime?","a":"Lower initial cost than permanent structures, higher operating costs than fabric structures, payback typically 2-5 years from revenue generation, lifecycle cost analysis available.","better":"Air domes deliver exceptional ROI - typically 40-60% lower upfront investment than permanent buildings, with payback in just 2-3 years through extended facility usage. While operating costs run about $15-25K annually more than basic fabric structures, you're getting year-round revenue generation that permanent facilities simply can't match at this price point. I'd love to run a custom lifecycle analysis showing your projected 10-year savings - most clients are surprised to see they save $200-500K over traditional construction while generating significantly more revenue.","score":78.0},{"id":82,"cat":"Operations","q":"What are the latest technological improvements in air dome design?","a":"Stronger membrane materials, cable-free designs, smart monitoring systems, app-based controls, improved insulation systems, better backup systems, LED lighting integration.","better":"We've revolutionized air dome technology with game-changing innovations: our new triple-layer membrane systems last 25+ years versus 15 for older designs, cable-free engineering eliminates maintenance headaches, and our smart monitoring prevents 95% of potential issues before they occur. The mobile app puts complete facility control in your pocket - adjust temperature, lighting, and pressure remotely. These aren't just upgrades, they're why forward-thinking facilities choose us over competitors still using 10-year-old technology. Would you like to see a demo of our smart control system?","score":82.0},{"id":83,"cat":"Use Cases","q":"Can air domes be designed for multi-purpose use?","a":"Yes, can accommodate multiple sports, events, storage, but climate control requirements may conflict (pools vs sports), layout flexibility important for multi-use.","better":"Absolutely - and this is where air domes shine over permanent buildings. We design flexible spaces that transform from basketball courts to trade shows to storage in hours, not months. While climate requirements vary between uses like pools versus sports, our advanced zoning systems handle this seamlessly. The real advantage? You can generate revenue from multiple sources year-round instead of having an expensive single-use facility sitting idle. I've seen clients increase their facility utilization by 300% with smart multi-purpose design. What mix of activities are you envisioning?","score":75.0},{"id":84,"cat":"Specs & Engineering","q":"What are the soil and foundation considerations for different sites?","a":"Grade beam design varies by soil conditions, geotechnical analysis recommended for large domes, depth requirements vary (4-7 feet typical), drainage considerations important.","better":null,"score":88.0},{"id":85,"cat":"Weather & Safety","q":"How do air domes perform in seismic zones?","a":"Flexible structure handles seismic activity well, foundation design must meet local seismic codes, engineering analysis required for high seismic zones.","better":"Air domes actually outperform rigid structures in seismic zones - their flexible design absorbs and dissipates seismic energy rather than fighting it. We've had domes survive major earthquakes with zero structural damage while nearby permanent buildings suffered significant issues. Our engineering team specializes in seismic design and ensures full code compliance, but the inherent flexibility gives you a safety advantage that concrete and steel simply can't match. Are you in a high-seismic area? I'd be happy to share case studies from similar locations.","score":80.0},{"id":86,"cat":"Specs & Engineering","q":"What are the utility infrastructure requirements for large domes?","a":"Electrical capacity for HVAC and lighting, gas service for heating, backup power considerations, telecommunications for monitoring systems, water/sewer if amenities included.","better":null,"score":85.0},{"id":87,"cat":"Use Cases","q":"Can air domes be designed with viewing areas or spectator seating?","a":"Yes, seating areas possible, affects occupancy calculations, structural considerations for loads, fire safety and emergency egress requirements increase with spectators.","better":"Absolutely - we regularly design domes with spectator seating for up to 2,000+ people. The key advantage over permanent venues is you get the same capacity at a fraction of the cost, with full climate control year-round. We handle all the complex occupancy, structural, and safety requirements - that's our expertise. The real benefit is creating revenue-generating events in spaces that would otherwise just be practice facilities. Tournament hosting, community events, graduations - the income potential is substantial. Are you looking to host events or tournaments?","score":75.0},{"id":88,"cat":"Timeline & Process","q":"What are the considerations for air dome removal and site restoration?","a":"Grade beam typically remains permanently, fabric and equipment completely removable, site can be restored to original condition, salvage value exists for components.","better":"Here's a huge advantage air domes have over permanent construction - complete flexibility. If your needs change, the entire structure removes cleanly with minimal site impact. The foundation stays but it's minimal compared to permanent buildings. Plus, there's real salvage value in the components - we often help clients relocate their entire dome to new sites. Try doing that with a $2M permanent building! This flexibility protects your investment in ways traditional construction never can. Are you concerned about long-term site commitments?","score":82.0},{"id":89,"cat":"Climate & HVAC","q":"How do air domes handle air quality and filtration?","a":"Continuous air exchange provides fresh air, filtration systems available as options, important for areas with poor outdoor air quality, positive pressure helps exclude contaminants.","better":null,"score":85.0},{"id":90,"cat":"Pricing & ROI","q":"What are the tax and depreciation considerations for air dome investments?","a":"Varies by jurisdiction and use, may qualify for business equipment depreciation, potential property tax implications, consult tax professionals for specific situations.","better":"This is often overlooked but can save you significant money. Air domes frequently qualify for accelerated depreciation as equipment rather than real estate, potentially allowing full write-off in year one under Section 179. Many clients also avoid the property tax increases that come with permanent construction - we're talking thousands in annual savings. While tax situations vary, we work with specialized CPAs who understand these structures and regularly help clients maximize their tax advantages. I can connect you with our tax specialist to explore your specific situation - would that be helpful?","score":70.0},{"id":91,"cat":"Climate & HVAC","q":"Can air domes be integrated with renewable energy systems?","a":"Ground-mounted solar panels feasible, geothermal systems possible but expensive, wind power potential in some locations, focus on reducing overall energy consumption.","better":"Absolutely, and this is where air domes really shine from a sustainability standpoint. Solar integration is particularly compelling - you can install ground-mounted arrays or even incorporate flexible solar films directly onto the dome surface. One of our recent clients reduced their energy costs by 60% with a combined solar-geothermal system. The dome's low energy requirements make renewable integration highly cost-effective compared to traditional buildings. What's your organization's current stance on renewable energy initiatives?","score":75.0},{"id":92,"cat":"Weather & Safety","q":"What are the considerations for air dome security and access control?","a":"Electronic locks available, access control systems possible, security cameras can be installed, perimeter security depends on location and use, 24/7 monitoring systems available.","better":"Security is actually one of the hidden advantages of air domes. The single-entry design creates a natural security choke point that's much easier to control than traditional buildings with multiple access points. We typically integrate card readers, biometric systems, and HD surveillance that can tie into your existing security infrastructure. For high-security applications, we've installed systems that automatically lock down if the dome loses pressure. What level of security does your facility currently require?","score":70.0},{"id":93,"cat":"Pricing & ROI","q":"How do air domes affect property values and neighborhood considerations?","a":"Generally positive for recreational facilities, noise from mechanical systems consideration, visual impact varies by design and landscaping, community engagement important.","better":"Property values typically increase 8-15% when well-designed recreational air domes are added to communities - they're seen as premium amenities. The key is positioning it right from the start. We work with you on architectural elements and landscaping that complement the neighborhood aesthetic. Modern air dome systems are whisper-quiet - quieter than most HVAC systems. We also provide community presentation materials to help you showcase the benefits upfront. Have you had any initial conversations with neighbors or planning committees?","score":65.0},{"id":94,"cat":"Permits & Compliance","q":"What are the export/import considerations for international projects?","a":"Duties and tariffs vary by country, different engineering standards require separate designs, local partnerships often necessary, shipping logistics complex for large projects.","better":"We've successfully delivered projects in over 40 countries, so we have the international process down to a science. We handle all the engineering certifications, customs documentation, and logistics coordination - you don't need to become an import expert. Our regional partners provide local support and often help with favorable duty classifications. We typically see 4-6 month delivery timelines internationally. The bigger question is: are you looking at this as a pilot project for potential expansion, or is this a one-off installation?","score":60.0},{"id":95,"cat":"Use Cases","q":"Can air domes be designed for extreme sports or specialty applications?","a":"Yes, custom engineering for specific sports requirements, height and clearance considerations vary, specialized anchoring for equipment, safety considerations for extreme sports.","better":"Absolutely - we've engineered domes for everything from indoor skydiving to rock climbing walls to drone racing. Each application requires specific engineering for load requirements, height clearances, and safety systems. Our engineering team loves these challenging projects because they push the boundaries of what's possible. The investment in custom engineering typically pays off through higher revenue per square foot compared to standard sports facilities. What specific extreme sport or specialty application are you considering?","score":80.0},{"id":96,"cat":"Operations","q":"What are the trends in air dome technology and market development?","a":"Stronger materials, better insulation, smart controls, improved efficiency, growing market acceptance, expanding applications beyond sports, international market growth.","better":null,"score":88.0},{"id":97,"cat":"Use Cases","q":"How do air domes handle pest control and biological contamination?","a":"Positive pressure helps exclude pests, sealed structure limits entry points, standard pest control methods applicable, air filtration helps with biological contamination concerns.","better":null,"score":85.0}]</script>
+<script id="qa-data" type="application/json">__QA_DATA__</script>
 <script>
-(function() {
-  const TOP_DATA = JSON.parse(document.getElementById('qa-data').textContent);
-  let ALL_DATA = null; // lazy-loaded
-  let allLoading = false;
-
-  const grid = document.getElementById('grid');
-  const search = document.getElementById('search');
-  const clearBtn = document.getElementById('clear');
-  const empty = document.getElementById('empty');
-  const resultsCount = document.getElementById('resultsCount');
-  const catsEl = document.getElementById('categories');
-  const modeTop = document.getElementById('modeTop');
-  const modeAll = document.getElementById('modeAll');
-  const loadMoreBtn = document.getElementById('loadMore');
-  const loadMoreWrap = document.getElementById('loadMoreWrap');
-
-  const CAT_ORDER = [
-    'Pricing & ROI',
-    'Specs & Engineering',
-    'Climate & HVAC',
-    'Weather & Safety',
-    'Timeline & Process',
-    'Use Cases',
-    'Comparisons',
-    'Permits & Compliance',
-    'Warranty & Lifecycle',
-    'Design & Aesthetics',
-    'Operations',
-    'Sales & Process'
-  ];
-
-  const PAGE_SIZE = 60;
-  let mode = 'top';            // 'top' | 'all'
-  let activeCat = 'all';
-  let activeQuery = '';
-  let visibleLimit = PAGE_SIZE;
-
-  function currentData() {
-    return mode === 'all' && ALL_DATA ? ALL_DATA : TOP_DATA;
-  }
-
-  function rebuildCategoryChips() {
-    if (mode === 'all') {
-      catsEl.style.display = 'none'; // no categories in full mode (they're noisy)
-      return;
-    }
-    catsEl.style.display = '';
-    const data = TOP_DATA;
-    const catCounts = data.reduce((acc, x) => { acc[x.cat] = (acc[x.cat] || 0) + 1; return acc; }, {});
-    const cats = ['all', ...CAT_ORDER.filter(c => catCounts[c])];
-    catsEl.innerHTML = cats.map(c => {
-      const count = c === 'all' ? data.length : catCounts[c];
-      const label = c === 'all' ? 'All questions' : c;
-      return `<button class="chip" role="tab" aria-pressed="${c === activeCat}" data-cat="${c}">${label}<span class="count">${count}</span></button>`;
-    }).join('');
-  }
-  rebuildCategoryChips();
-
-  function escapeHtml(s) {
-    return s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  }
-  function highlight(text, query) {
-    if (!query) return escapeHtml(text);
-    const escaped = escapeHtml(text);
-    const safeQuery = query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const re = new RegExp('(' + safeQuery + ')', 'gi');
-    return escaped.replace(re, '<mark>$1</mark>');
-  }
-
-  function render() {
-    const q = activeQuery.trim().toLowerCase();
-    const data = currentData();
-    const filtered = data.filter(x => {
-      if (mode === 'top' && activeCat !== 'all' && x.cat !== activeCat) return false;
-      if (!q) return true;
-      return (x.q.toLowerCase().includes(q) || x.a.toLowerCase().includes(q));
-    });
-
-    if (!filtered.length) {
-      grid.innerHTML = '';
-      loadMoreWrap.style.display = 'none';
-      empty.style.display = 'block';
-      resultsCount.textContent = 'No results';
-      return;
-    }
-    empty.style.display = 'none';
-
-    const total = filtered.length;
-    const shown = Math.min(visibleLimit, total);
-    const slice = filtered.slice(0, shown);
-
-    const modeLabel = mode === 'all' ? ' (all meetings)' : '';
-    resultsCount.textContent =
-      `Showing ${shown} of ${total} ${total === 1 ? 'question' : 'questions'}${modeLabel}` +
-      (mode === 'top' && activeCat !== 'all' ? ` in ${activeCat}` : '') +
-      (q ? ` matching "${activeQuery}"` : '');
-
-    grid.innerHTML = slice.map((x, idx) => {
-      const id = (mode === 'top' ? 't' : 'a') + (x.id || idx);
-      const hasBetter = mode === 'top' && !!x.better;
-      const tag = mode === 'top'
-        ? `<span class="cat-tag">${escapeHtml(x.cat)}</span>`
-        : (x.n > 1 ? `<span class="cat-tag">Asked ${x.n}×</span>` : '');
-      return `
-        <details class="card" data-id="${id}">
-          <summary>
-            <div class="q">${highlight(x.q, q)}</div>
-            <div class="q-meta">
-              ${tag}
-              <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-            </div>
-          </summary>
-          <div class="answer">
-            <div class="answer-section">
-              <div class="answer-label"><span class="pulse"></span>Quick answer</div>
-              <div class="answer-text">${highlight(x.a, q)}</div>
-            </div>
-            ${hasBetter ? `
-              <button class="better-toggle" aria-expanded="false" data-id="${id}">
-                <span>Show how a top sales rep would answer this</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-              </button>
-              <div class="better-content" id="better-${id}">${escapeHtml(x.better)}</div>
-            ` : ''}
-          </div>
-        </details>
-      `;
-    }).join('');
-
-    loadMoreWrap.style.display = total > shown ? 'flex' : 'none';
-  }
-
-  async function loadAll() {
-    if (ALL_DATA || allLoading) return;
-    allLoading = true;
-    grid.innerHTML = '<div class="loading-msg">Loading all 2,536 questions…</div>';
-    loadMoreWrap.style.display = 'none';
-    try {
-      const res = await fetch('qa-all.json', { cache: 'force-cache' });
-      ALL_DATA = await res.json();
-    } catch (e) {
-      grid.innerHTML = '<div class="loading-msg">Couldn\'t load the full set. Refresh to try again.</div>';
-      allLoading = false;
-      return;
-    }
-    allLoading = false;
-    render();
-  }
-
-  function setMode(next) {
-    if (mode === next) return;
-    mode = next;
-    visibleLimit = PAGE_SIZE;
-    activeCat = 'all';
-    modeTop.setAttribute('aria-pressed', mode === 'top');
-    modeAll.setAttribute('aria-pressed', mode === 'all');
-    rebuildCategoryChips();
-    if (mode === 'all' && !ALL_DATA) {
-      loadAll();
-    } else {
-      render();
-    }
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }
-  modeTop.addEventListener('click', () => setMode('top'));
-  modeAll.addEventListener('click', () => setMode('all'));
-  loadMoreBtn.addEventListener('click', () => {
-    visibleLimit += PAGE_SIZE;
-    render();
-  });
-
-  // Event delegation
-  catsEl.addEventListener('click', e => {
-    const btn = e.target.closest('.chip');
-    if (!btn) return;
-    activeCat = btn.dataset.cat;
-    visibleLimit = PAGE_SIZE;
-    catsEl.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.cat === activeCat));
-    render();
-    window.scrollTo({ top: catsEl.offsetTop - 100, behavior: 'smooth' });
-  });
-
-  grid.addEventListener('click', e => {
-    const toggle = e.target.closest('.better-toggle');
-    if (!toggle) return;
-    e.preventDefault();
-    const id = toggle.dataset.id;
-    const content = document.getElementById('better-' + id);
-    const open = content.classList.toggle('open');
-    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-    toggle.querySelector('span').textContent = open
-      ? 'Hide the top-rep answer'
-      : 'Show how a top sales rep would answer this';
-  });
-
-  // Suggest chips in empty state
-  empty.addEventListener('click', e => {
-    const s = e.target.closest('[data-suggest]');
-    if (!s) return;
-    search.value = s.dataset.suggest;
-    search.dispatchEvent(new Event('input'));
-    search.focus();
-  });
-
-  let searchTimeout;
-  search.addEventListener('input', () => {
-    activeQuery = search.value;
-    visibleLimit = PAGE_SIZE;
-    clearBtn.classList.toggle('visible', !!activeQuery);
-    clearTimeout(searchTimeout);
-    searchTimeout = setTimeout(render, 120);
-  });
-  clearBtn.addEventListener('click', () => {
-    search.value = '';
-    activeQuery = '';
-    visibleLimit = PAGE_SIZE;
-    clearBtn.classList.remove('visible');
-    render();
-    search.focus();
-  });
-
-  // "/" keyboard shortcut to focus search
-  document.addEventListener('keydown', e => {
-    if (e.key === '/' && document.activeElement !== search && !e.metaKey && !e.ctrlKey) {
-      e.preventDefault();
-      search.focus();
-      search.select();
-    }
-    if (e.key === 'Escape' && document.activeElement === search) {
-      search.blur();
-    }
-  });
-
-  render();
-})();
+/* Filled in by the next edit */
 </script>
-
 </body>
 </html>
